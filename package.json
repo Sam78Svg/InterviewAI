@@ -4,12 +4,12 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "lint": "eslint .",
-    "preview": "vite preview",
-    "server": "node server/server.js",
-    "server-test": "nodemon server/server.js"
+    "dev": "npm --prefix Client run dev",
+    "build": "npm --prefix Client run build",
+    "lint": "npm --prefix Client run lint",
+    "preview": "npm --prefix Client run preview",
+    "server": "node Server/src/server.js",
+    "server-test": "nodemon Server/src/server.js"
   },
   "dependencies": {
     "cors": "^2.8.6",

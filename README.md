@@ -1,16 +1,31 @@
-# React + Vite
+# InterviewAI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+InterviewAI is a JavaScript MERN application for AI-powered, text-first mock interviews. The current frontend uses Vite and CSS-built artwork rather than copied imagery.
 
-Currently, two official plugins are available:
+## Run locally
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+From the repository root:
 
-## React Compiler
+```sh
+npm install
+npm run dev
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The frontend lives in `Client/`. Root scripts forward frontend commands to that Vite app:
 
-## Expanding the ESLint configuration
+```sh
+npm run build
+npm run lint
+npm run preview
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The Express server is started separately with `npm run server`. Verify it at `GET http://localhost:5000/api/health`, which returns:
+
+```json
+{
+  "success": true,
+  "message": "InterviewAI server is running"
+}
+```
+
+The initial product scope is text-based role-specific technical, behavioral, and HR interview practice. Resume analysis and voice sessions are later roadmap items.
