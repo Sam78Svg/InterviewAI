@@ -17,7 +17,7 @@
 
 html {
   min-width: 320px;
-  scroll-padding-top: 86px;
+  scroll-padding-top: 96px;
 }
 
 body {
@@ -51,15 +51,25 @@ a:focus-visible {
 }
 
 section {
-  scroll-margin-top: 86px;
+  scroll-margin-top: 96px;
+}
+
+@media (max-width: 900px) {
+  html {
+    scroll-padding-top: 84px;
+  }
+
+  section {
+    scroll-margin-top: 84px;
+  }
 }
 
 @media (max-width: 640px) {
   html {
-    scroll-padding-top: 70px;
+    scroll-padding-top: 78px;
   }
 
   section {
-    scroll-margin-top: 70px;
+    scroll-margin-top: 78px;
   }
 }
