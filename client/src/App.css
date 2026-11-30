@@ -1482,7 +1482,7 @@
   }
 
   .site-nav {
-    top: 61px;
+    top: calc(100% + 8px);
     right: 13px;
     width: calc(100vw - 26px);
     padding: 23px;
