@@ -1490,15 +1490,15 @@
   }
 
   .header-cta {
-    min-height: 40px;
+    min-height: 44px;
     gap: 9px;
     padding: 0 13px;
     font-size: 0.69rem;
   }
 
   .menu-button {
-    width: 43px;
-    height: 43px;
+    width: 44px;
+    height: 44px;
   }
 
   .site-nav {
