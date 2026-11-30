@@ -140,6 +140,16 @@
   color: #e8322d;
 }
 
+@media (min-width: 901px) {
+  .site-nav > a:not(.nav-start):hover,
+  .site-nav > a:not(.nav-start):focus-visible {
+    text-decoration: underline;
+    text-decoration-color: rgb(232 50 45 / 45%);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 7px;
+  }
+}
+
 .nav-index,
 .nav-arrow {
   display: none;
