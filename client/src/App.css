@@ -1431,7 +1431,18 @@
   }
 
   .process-track {
-    gap: 18px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 42px 22px;
+    margin-top: 78px;
+  }
+
+  .track-line {
+    display: none;
+  }
+
+  .process-step {
+    padding-top: 28px;
+    border-top: 1px solid #d6d3de;
   }
 
   .process-step h3 {
@@ -1702,6 +1713,7 @@
   .process-step {
     min-height: 118px;
     padding: 0 0 22px 42px;
+    border-top: 0;
   }
 
   .process-number {
