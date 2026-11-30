@@ -621,6 +621,16 @@
   font-weight: 700;
 }
 
+.text-link span {
+  display: inline-block;
+  transition: transform 180ms ease;
+}
+
+.text-link:hover span,
+.text-link:focus-visible span {
+  transform: translate(3px, -3px);
+}
+
 .benefits-section {
   position: relative;
   overflow: hidden;
