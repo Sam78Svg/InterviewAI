@@ -55,7 +55,8 @@
   transition:
     background 180ms ease,
     color 180ms ease,
-    transform 180ms ease;
+    transform 180ms ease,
+    box-shadow 180ms ease;
 }
 
 .header-cta {
@@ -70,6 +71,8 @@
 .header-cta:hover {
   background: #c92522;
   border-color: #c92522;
+  box-shadow: 0 8px 18px rgb(201 37 34 / 20%);
+  transform: translateY(-2px);
 }
 
 .menu-button {
