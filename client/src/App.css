@@ -970,6 +970,14 @@
   background: #fff;
   border: 1px solid #e8e6eb;
   border-radius: 14px;
+  transition:
+    border-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.audience-card:focus-within {
+  border-color: rgb(166 142 255 / 55%);
+  box-shadow: 0 8px 26px rgb(34 28 45 / 6%);
 }
 
 .audience-card-top {
