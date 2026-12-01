@@ -75,6 +75,12 @@
   transform: translateY(-2px);
 }
 
+.header-cta:active,
+.pill-button:active,
+.nav-start:active {
+  transform: scale(0.98);
+}
+
 .header-cta span,
 .pill-button span {
   display: inline-block;
@@ -1438,6 +1444,7 @@
     border-radius: 999px;
     font-size: 0.82rem;
     font-weight: 700;
+    transition: transform 160ms ease;
   }
 
   .hero {
