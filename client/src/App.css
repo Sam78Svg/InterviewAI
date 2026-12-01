@@ -75,6 +75,19 @@
   transform: translateY(-2px);
 }
 
+.header-cta span,
+.pill-button span {
+  display: inline-block;
+  transition: transform 180ms ease;
+}
+
+.header-cta:hover span,
+.header-cta:focus-visible span,
+.pill-button:hover span,
+.pill-button:focus-visible span {
+  transform: translate(3px, -3px);
+}
+
 .menu-button {
   display: none;
   width: 50px;
@@ -1330,11 +1343,15 @@
     right: 24px;
     display: none;
     width: min(440px, calc(100vw - 48px));
+    max-height: calc(100vh - 100px);
+    max-height: calc(100svh - 100px);
     flex-direction: column;
     align-items: stretch;
     justify-self: auto;
     gap: 0;
     padding: 24px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
     color: #24212d;
     background: rgb(255 255 255 / 84%);
     border: 1px solid rgb(255 255 255 / 78%);
