@@ -75,25 +75,6 @@
   transform: translateY(-2px);
 }
 
-.header-cta:active,
-.pill-button:active,
-.nav-start:active {
-  transform: scale(0.98);
-}
-
-.header-cta span,
-.pill-button span {
-  display: inline-block;
-  transition: transform 180ms ease;
-}
-
-.header-cta:hover span,
-.header-cta:focus-visible span,
-.pill-button:hover span,
-.pill-button:focus-visible span {
-  transform: translate(3px, -3px);
-}
-
 .menu-button {
   display: none;
   width: 50px;
@@ -437,9 +418,9 @@
 }
 
 .section-lead {
-  max-width: 620px;
+  max-width: 650px;
   margin: 0 auto;
-  color: #6f6f7a;
+  color: #797982;
   font-size: 1.05rem;
   line-height: 1.75;
 }
@@ -896,7 +877,7 @@
   justify-content: space-between;
   gap: 10px;
   color: #75727c;
-  font-size: 0.6rem;
+  font-size: 0.55rem;
   font-weight: 700;
   letter-spacing: 0.12em;
 }
@@ -1012,7 +993,7 @@
   display: flex;
   justify-content: space-between;
   color: #77747e;
-  font-size: 0.6rem;
+  font-size: 0.56rem;
   font-weight: 700;
   letter-spacing: 0.13em;
 }
@@ -1093,22 +1074,6 @@
   border-top: 1px solid #e8e6eb;
   font-size: 0.77rem;
   font-weight: 700;
-  transition: color 180ms ease;
-}
-
-.audience-card > a:hover,
-.audience-card > a:focus-visible {
-  color: #806bb4;
-}
-
-.audience-card > a span {
-  display: inline-block;
-  transition: transform 180ms ease;
-}
-
-.audience-card > a:hover span,
-.audience-card > a:focus-visible span {
-  transform: translate(3px, -3px);
 }
 
 .contact-section {
@@ -1314,11 +1279,9 @@
 .footer-nav > a {
   color: #d6d4dd;
   font-size: 0.82rem;
-  transition: color 160ms ease;
 }
 
-.footer-nav > a:hover,
-.footer-nav > a:focus-visible {
+.footer-nav > a:hover {
   color: #c1b2f3;
 }
 
@@ -1327,23 +1290,11 @@
   align-items: flex-start;
   justify-content: flex-end;
   gap: 12px;
-  transition: color 160ms ease;
-}
-
-.back-top:hover,
-.back-top:focus-visible {
-  color: #c1b2f3;
 }
 
 .back-top span {
   color: #c1b2f3;
   font-size: 0.9rem;
-  transition: transform 180ms ease;
-}
-
-.back-top:hover span,
-.back-top:focus-visible span {
-  transform: translateY(-3px);
 }
 
 .footer-bottom {
@@ -1458,7 +1409,6 @@
     border-radius: 999px;
     font-size: 0.82rem;
     font-weight: 700;
-    transition: transform 160ms ease;
   }
 
   .hero {
