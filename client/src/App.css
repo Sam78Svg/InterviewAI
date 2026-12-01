@@ -437,9 +437,9 @@
 }
 
 .section-lead {
-  max-width: 650px;
+  max-width: 620px;
   margin: 0 auto;
-  color: #797982;
+  color: #6f6f7a;
   font-size: 1.05rem;
   line-height: 1.75;
 }
