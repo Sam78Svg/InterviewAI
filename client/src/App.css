@@ -1470,7 +1470,11 @@
   }
 
   .feature-card {
-    grid-template-columns: 1fr 0.9fr;
+    grid-template-columns: 1fr;
+  }
+
+  .practice-visual {
+    min-height: 430px;
   }
 
   .feature-copy {
