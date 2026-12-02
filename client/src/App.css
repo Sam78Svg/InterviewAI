@@ -1333,11 +1333,23 @@
   align-items: flex-start;
   justify-content: flex-end;
   gap: 12px;
+  transition: color 160ms ease;
+}
+
+.back-top:hover,
+.back-top:focus-visible {
+  color: #c1b2f3;
 }
 
 .back-top span {
   color: #c1b2f3;
   font-size: 0.9rem;
+  transition: transform 160ms ease;
+}
+
+.back-top:hover span,
+.back-top:focus-visible span {
+  transform: translateY(-3px);
 }
 
 .footer-bottom {
