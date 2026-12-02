@@ -1096,6 +1096,21 @@
   border-top: 1px solid #e8e6eb;
   font-size: 0.77rem;
   font-weight: 700;
+  transition: color 180ms ease;
+}
+
+.audience-card > a span {
+  transition: transform 180ms ease;
+}
+
+.audience-card > a:hover,
+.audience-card > a:focus-visible {
+  color: #8063ba;
+}
+
+.audience-card > a:hover span,
+.audience-card > a:focus-visible span {
+  transform: translate(3px, -3px);
 }
 
 .contact-section {
