@@ -159,6 +159,22 @@
   display: none;
 }
 
+.nav-start span {
+  transition: transform 180ms ease;
+}
+
+.nav-start:hover,
+.nav-start:focus-visible {
+  background: #c92522;
+  box-shadow: 0 8px 18px rgb(201 37 34 / 20%);
+  transform: translateY(-2px);
+}
+
+.nav-start:hover span,
+.nav-start:focus-visible span {
+  transform: translate(3px, -3px);
+}
+
 .hero {
   position: relative;
   display: flex;
