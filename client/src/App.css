@@ -1317,10 +1317,15 @@
 .footer-nav > a {
   color: #d6d4dd;
   font-size: 0.82rem;
+  transition:
+    color 160ms ease,
+    transform 160ms ease;
 }
 
-.footer-nav > a:hover {
+.footer-nav > a:hover,
+.footer-nav > a:focus-visible {
   color: #c1b2f3;
+  transform: translateX(3px);
 }
 
 .back-top {
