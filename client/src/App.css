@@ -440,11 +440,13 @@
 }
 
 .section-lead {
-  max-width: 650px;
+  max-width: 620px;
   margin: 0 auto;
   color: #797982;
   font-size: 1.05rem;
-  line-height: 1.75;
+  letter-spacing: 0.005em;
+  line-height: 1.7;
+  text-wrap: balance;
 }
 
 .feature-card {
