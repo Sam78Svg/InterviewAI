@@ -59,6 +59,13 @@
     box-shadow 180ms ease;
 }
 
+.header-cta span,
+.pill-button span,
+.nav-start span {
+  display: inline-block;
+  transition: transform 180ms ease;
+}
+
 .header-cta {
   min-height: 48px;
   padding: 0 22px;
@@ -73,6 +80,21 @@
   border-color: #c92522;
   box-shadow: 0 8px 18px rgb(201 37 34 / 20%);
   transform: translateY(-2px);
+}
+
+.header-cta:hover span,
+.header-cta:focus-visible span,
+.pill-button:hover span,
+.pill-button:focus-visible span,
+.nav-start:hover span,
+.nav-start:focus-visible span {
+  transform: translate(3px, -3px);
+}
+
+.header-cta:active,
+.pill-button:active,
+.nav-start:active {
+  transform: translateY(0);
 }
 
 .menu-button {
