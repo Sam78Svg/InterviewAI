@@ -362,6 +362,12 @@
   transform: translateY(-2px);
 }
 
+.header-cta:active,
+.pill-button:active {
+  box-shadow: none;
+  transform: translateY(0) scale(0.98);
+}
+
 .hero-caption {
   position: absolute;
   z-index: 2;
