@@ -1045,11 +1045,19 @@
   box-shadow: 0 8px 26px rgb(34 28 45 / 6%);
 }
 
+.audience-card:focus-within .audience-emblem {
+  transform: rotate(4deg);
+}
+
 @media (hover: hover) {
   .audience-card:hover {
     border-color: rgb(166 142 255 / 55%);
     box-shadow: 0 8px 26px rgb(34 28 45 / 6%);
     transform: translateY(-3px);
+  }
+
+  .audience-card:hover .audience-emblem {
+    transform: rotate(4deg);
   }
 }
 
@@ -1075,6 +1083,7 @@
   background: radial-gradient(circle at 35% 30%, #a398c2, #5c567c 65%, #312e40);
   border: 1px solid #d5cfdf;
   border-radius: 50%;
+  transition: transform 180ms ease;
   box-shadow:
     inset -12px -13px 25px rgb(16 14 29 / 30%),
     0 12px 30px rgb(70 56 103 / 15%);
