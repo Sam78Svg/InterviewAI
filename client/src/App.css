@@ -89,12 +89,18 @@
   border: 1px solid #e5e1e9;
   border-radius: 50%;
   cursor: pointer;
-  transition: background 180ms ease;
+  transition:
+    background 180ms ease,
+    transform 180ms ease;
 }
 
 .menu-button:hover,
 .menu-button.is-open {
   background: #f4f1f8;
+}
+
+.menu-button:active {
+  transform: scale(0.94);
 }
 
 .menu-button span {
