@@ -769,7 +769,7 @@
 }
 
 .benefit-mark {
-  padding-top: 1px;
+  align-self: center;
   color: #815fb0;
   font-size: 1.25rem;
   text-align: right;
