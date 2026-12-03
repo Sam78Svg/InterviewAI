@@ -413,12 +413,24 @@
   font-size: 0.57rem;
   font-weight: 700;
   letter-spacing: 0.17em;
+  transition: color 180ms ease;
 }
 
 .scroll-cue span {
   width: 29px;
   height: 1px;
   background: #e8322d;
+  transition: width 180ms ease;
+}
+
+.scroll-cue:hover,
+.scroll-cue:focus-visible {
+  color: #8063ba;
+}
+
+.scroll-cue:hover span,
+.scroll-cue:focus-visible span {
+  width: 40px;
 }
 
 .section-shell {
