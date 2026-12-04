@@ -92,3 +92,12 @@
 .audience-card > a:focus-visible > span {
   transform: translate(3px, -3px);
 }
+
+.footer-nav > a {
+  transition: color 160ms ease;
+}
+
+.footer-nav > a:hover,
+.footer-nav > a:focus-visible {
+  color: #c1b2f3;
+}
