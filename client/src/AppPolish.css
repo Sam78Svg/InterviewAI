@@ -53,3 +53,9 @@
     border-radius: 8px;
   }
 }
+
+@media (hover: hover) {
+  .topic-card:hover {
+    border-color: rgb(114 98 152 / 28%);
+  }
+}
