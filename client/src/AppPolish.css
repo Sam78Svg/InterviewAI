@@ -1,0 +1,10 @@
+@media (min-width: 641px) and (max-width: 900px) {
+  .feature-card {
+    min-height: 0;
+    grid-template-columns: 1fr;
+  }
+
+  .practice-visual {
+    min-height: clamp(320px, 48vw, 420px);
+  }
+}
