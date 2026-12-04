@@ -18,6 +18,8 @@
 html {
   min-width: 320px;
   scroll-padding-top: 96px;
+  scrollbar-color: #9c8acb #f5f4f6;
+  scrollbar-width: thin;
 }
 
 body {
