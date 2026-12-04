@@ -33,4 +33,9 @@
     width: 42px;
     height: 42px;
   }
+
+  .section-heading h2,
+  .benefits-intro h2 {
+    font-size: clamp(2rem, 9vw, 2.45rem);
+  }
 }
