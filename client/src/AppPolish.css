@@ -59,3 +59,15 @@
     border-color: rgb(114 98 152 / 28%);
   }
 }
+
+.header-cta > span,
+.pill-button > span {
+  transition: transform 180ms ease;
+}
+
+.header-cta:hover > span,
+.header-cta:focus-visible > span,
+.pill-button:hover > span,
+.pill-button:focus-visible > span {
+  transform: translate(3px, -3px);
+}
