@@ -101,3 +101,21 @@
 .footer-nav > a:focus-visible {
   color: #c1b2f3;
 }
+
+.back-top {
+  transition: color 160ms ease;
+}
+
+.back-top span {
+  transition: transform 160ms ease;
+}
+
+.back-top:hover,
+.back-top:focus-visible {
+  color: #c1b2f3;
+}
+
+.back-top:hover span,
+.back-top:focus-visible span {
+  transform: translateY(-3px);
+}
