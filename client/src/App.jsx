@@ -143,6 +143,9 @@ function App() {
 
   return (
     <>
+      <a className="skip-link" href="#main-content">
+        Skip to main content
+      </a>
       <header className="site-header" ref={headerRef}>
         <a className="brand" href="#home" onClick={closeMenu} aria-label="InterviewAI home">
           interview<span>AI</span>
@@ -187,7 +190,7 @@ function App() {
         </div>
       </header>
 
-      <main>
+      <main id="main-content">
         <section className="hero" id="home" aria-label="Welcome to InterviewAI">
           <div className="hero-art" aria-hidden="true">
             <div className="hero-grid" />
