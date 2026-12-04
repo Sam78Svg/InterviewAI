@@ -39,3 +39,17 @@
     font-size: clamp(2rem, 9vw, 2.45rem);
   }
 }
+
+@media (max-width: 900px) {
+  .site-nav > a:not(.nav-start) {
+    transition:
+      background-color 160ms ease,
+      color 160ms ease;
+  }
+
+  .site-nav > a:not(.nav-start):hover,
+  .site-nav > a:not(.nav-start):focus-visible {
+    background-color: #f4f1f8;
+    border-radius: 8px;
+  }
+}
