@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import "./App.css";
+import "./AppPolish.css";
 
 const navigation = [
   ["Work", "#experience"],

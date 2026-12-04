@@ -8,3 +8,29 @@
     min-height: clamp(320px, 48vw, 420px);
   }
 }
+
+@media (max-width: 380px) {
+  .site-header {
+    padding-right: 14px;
+    padding-left: 14px;
+  }
+
+  .brand {
+    font-size: 1.2rem;
+  }
+
+  .header-actions {
+    gap: 7px;
+  }
+
+  .header-cta {
+    min-height: 42px;
+    gap: 7px;
+    padding: 0 10px;
+  }
+
+  .menu-button {
+    width: 42px;
+    height: 42px;
+  }
+}
