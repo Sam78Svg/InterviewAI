@@ -119,3 +119,7 @@
 .back-top:focus-visible span {
   transform: translateY(-3px);
 }
+
+.topic-card-top {
+  color: #5f5c66;
+}
