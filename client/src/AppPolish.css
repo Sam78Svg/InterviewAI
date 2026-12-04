@@ -71,3 +71,24 @@
 .pill-button:focus-visible > span {
   transform: translate(3px, -3px);
 }
+
+.audience-card > a {
+  transition:
+    border-color 160ms ease,
+    color 160ms ease;
+}
+
+.audience-card > a > span {
+  transition: transform 160ms ease;
+}
+
+.audience-card > a:hover,
+.audience-card > a:focus-visible {
+  color: #6f52a6;
+  border-color: #b8a1ff;
+}
+
+.audience-card > a:hover > span,
+.audience-card > a:focus-visible > span {
+  transform: translate(3px, -3px);
+}
