@@ -349,7 +349,7 @@ function App() {
               className="relative flex min-h-92 items-center justify-center overflow-hidden bg-linear-to-br from-teal-300 via-sky-200 to-violet-300 p-7 text-slate-950 nav:min-h-[clamp(20rem,48vw,26.25rem)]"
               aria-label="Illustration of a practice question"
             >
-              <div className="absolute inset-0 opacity-30 [background-image:linear-gradient(to_right,rgba(255,255,255,0.6)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.6)_1px,transparent_1px)] [background-size:2.5rem_2.5rem]" />
+              <div className="absolute inset-0 opacity-30 bg-[linear-gradient(to_right,rgba(255,255,255,0.6)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.6)_1px,transparent_1px)][background-size:2.5rem_2.5rem]" />
               <div className="absolute inset-[-30%] rounded-full border border-white/50" />
               <div className="absolute inset-[4%] rounded-full border border-white/40" />
               <div className="absolute left-5 right-5 top-6 z-10 flex justify-between gap-4 text-[0.55rem] font-bold tracking-[0.12em] text-slate-700 sm:left-8 sm:right-8">
