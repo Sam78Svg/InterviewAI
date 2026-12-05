@@ -37,8 +37,16 @@ const steps = [
     "Answer in your own words",
     "Take each question at a time and explain your thinking.",
   ],
-  ["04", "Review AI feedback", "See useful notes on your answer and areas to improve."],
-  ["05", "Track your progress", "Return to past sessions and build on what you learned."],
+  [
+    "04",
+    "Review AI feedback",
+    "See useful notes on your answer and areas to improve.",
+  ],
+  [
+    "05",
+    "Track your progress",
+    "Return to past sessions and build on what you learned.",
+  ],
 ];
 
 const topics = [
@@ -96,13 +104,15 @@ const audiences = [
   {
     number: "02",
     title: "Making a change",
-    description: "Get ready to bring your experience into a new role or direction.",
+    description:
+      "Get ready to bring your experience into a new role or direction.",
     tag: "CAREER MOVERS",
   },
   {
     number: "03",
     title: "Going further",
-    description: "Sharpen how you explain the work and ideas you already know well.",
+    description:
+      "Sharpen how you explain the work and ideas you already know well.",
     tag: "EXPERIENCED CANDIDATES",
   },
 ];
@@ -191,12 +201,12 @@ function App() {
         Skip to main content
       </a>
       <header
-        className="fixed inset-x-0 top-0 z-30 flex h-[4.5rem] items-center justify-between border-b border-white/80 bg-white/90 px-5 text-slate-900 shadow-sm backdrop-blur-xl max-[380px]:px-3.5 nav:grid nav:h-[5.5rem] nav:grid-cols-[1fr_auto_1fr] nav:gap-7 nav:px-[5%]"
+        className="fixed inset-x-0 top-0 z-30 flex h-18 items-center justify-between border-b border-white/80 bg-white/90 px-5 text-slate-900 shadow-sm backdrop-blur-xl max-[380px]:px-3.5 nav:grid nav:h-22 nav:grid-cols-[1fr_auto_1fr] nav:gap-7 nav:px-[5%]"
         ref={headerRef}
       >
         <Brand onClick={closeMenu} />
         <nav
-          className={`${menuOpen ? "flex" : "hidden"} absolute right-3 top-[calc(100%+0.5rem)] z-30 max-h-[calc(100svh-6rem)] w-[calc(100vw-1.5rem)] flex-col gap-0 overflow-y-auto overscroll-contain rounded-3xl border border-white/80 bg-white/95 p-5 text-slate-900 shadow-2xl backdrop-blur-xl max-[640px]:right-[13px] max-[640px]:w-[calc(100vw-26px)] nav:static nav:flex nav:max-h-none nav:w-auto nav:flex-row nav:items-center nav:justify-self-center nav:gap-[clamp(1.125rem,2.7vw,2.875rem)] nav:overflow-visible nav:rounded-none nav:border-0 nav:bg-transparent nav:p-0 nav:shadow-none nav:backdrop-blur-none`}
+          className={`${menuOpen ? "flex" : "hidden"} absolute right-3 top-[calc(100%+0.5rem)] z-30 max-h-[calc(100svh-6rem)] w-[calc(100vw-1.5rem)] flex-col gap-0 overflow-y-auto overscroll-contain rounded-3xl border border-white/80 bg-white/95 p-5 text-slate-900 shadow-2xl backdrop-blur-xl max-sm:right-3.25 max-sm:w-[calc(100vw-26px)] nav:static nav:flex nav:max-h-none nav:w-auto nav:flex-row nav:items-center nav:justify-self-center nav:gap-[clamp(1.125rem,2.7vw,2.875rem)] nav:overflow-visible nav:rounded-none nav:border-0 nav:bg-transparent nav:p-0 nav:shadow-none nav:backdrop-blur-none`}
           id="site-navigation"
           aria-label="Main navigation"
         >
@@ -215,7 +225,10 @@ function App() {
                 0{index + 1}
               </span>
               <span>{label}</span>
-              <span className="text-right text-orange-700 nav:hidden" aria-hidden="true">
+              <span
+                className="text-right text-orange-700 nav:hidden"
+                aria-hidden="true"
+              >
                 ↗
               </span>
             </a>
@@ -234,7 +247,13 @@ function App() {
             href="#topics"
             aria-label="Get started with interview practice"
           >
-            Get started <span className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden="true">↗</span>
+            Get started{" "}
+            <span
+              className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+              aria-hidden="true"
+            >
+              ↗
+            </span>
           </a>
           <button
             className="flex size-11 flex-col items-center justify-center gap-1.5 rounded-full border border-slate-200 bg-white text-slate-800 transition hover:bg-violet-50 nav:hidden"
@@ -244,13 +263,13 @@ function App() {
             onClick={() => setMenuOpen((open) => !open)}
           >
             <span
-              className={`h-px w-[18px] bg-current transition-transform ${
-                menuOpen ? "translate-y-[4px] rotate-45" : ""
+              className={`h-px w-4.5 bg-current transition-transform ${
+                menuOpen ? "translate-y-1 rotate-45" : ""
               }`}
             />
             <span
-              className={`h-px w-[18px] bg-current transition-transform ${
-                menuOpen ? "-translate-y-[4px] -rotate-45" : ""
+              className={`h-px w-4.5 bg-current transition-transform ${
+                menuOpen ? "-translate-y-1] -rotate-45" : ""
               }`}
             />
           </button>
@@ -259,18 +278,18 @@ function App() {
 
       <main id="main-content">
         <section
-          className="relative flex min-h-[44rem] h-[min(100svh,65rem)] items-end overflow-hidden bg-[radial-gradient(ellipse_at_75%_32%,#c9f4e2_0%,#e4e6ff_35%,transparent_68%),linear-gradient(135deg,#fffdf6,#fff7ed)] text-slate-950"
+          className="relative flex min-h-176 h-[min(100svh,65rem)] items-end overflow-hidden bg-[radial-gradient(ellipse_at_75%_32%,#c9f4e2_0%,#e4e6ff_35%,transparent_68%),linear-gradient(135deg,#fffdf6,#fff7ed)] text-slate-950"
           id="home"
           aria-label="Welcome to InterviewAI"
         >
           <div
-            className="pointer-events-none absolute right-[-8%] top-[12%] aspect-square w-[min(62vw,42rem)] rounded-full bg-gradient-to-br from-lime-200 via-teal-200 to-violet-300 opacity-80 shadow-[inset_-2rem_-2rem_5rem_rgba(54,73,125,0.12),0_0_6rem_rgba(145,163,219,0.22)] max-md:right-[-42%] max-md:top-[14%] max-md:w-[110vw]"
+            className="pointer-events-none absolute right-[-8%] top-[12%] aspect-square w-[min(62vw,42rem)] rounded-full bg-linear-to-br from-lime-200 via-teal-200 to-violet-300 opacity-80 shadow-[inset_-2rem_-2rem_5rem_rgba(54,73,125,0.12),0_0_6rem_rgba(145,163,219,0.22)] max-md:right-[-42%] max-md:top-[14%] max-md:w-[110vw]"
             aria-hidden="true"
           >
             <div className="absolute inset-[12%] rounded-full border border-white/60" />
             <div className="absolute inset-[24%] rounded-full border border-white/50" />
           </div>
-          <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#fffdf6]/90 via-[#fffdf6]/45 to-transparent max-md:bg-gradient-to-b max-md:from-[#fffdf6]/35 max-md:via-transparent max-md:to-[#fffdf6]/90" />
+          <div className="pointer-events-none absolute inset-0 bg-linear-to-r from-[#fffdf6]/90 via-[#fffdf6]/45 to-transparent max-md:bg-linear-to-b max-md:from-[#fffdf6]/35 max-md:via-transparent max-md:to-[#fffdf6]/90" />
           <div className="relative z-10 w-full px-5 pb-28 sm:px-8 md:pb-32 lg:px-[5%]">
             <Eyebrow>AI MOCK INTERVIEWS · PRACTICE WITH PURPOSE</Eyebrow>
             <h1 className="mb-7 font-display text-[clamp(3.4rem,9.5vw,8.5rem)] font-extrabold leading-[0.9] tracking-[-0.08em] text-slate-950">
@@ -282,11 +301,10 @@ function App() {
                 STARTS HERE.
               </em>
             </h1>
-            <div className="flex max-w-[74rem] flex-col items-start justify-between gap-6 md:flex-row md:items-end">
-              <p className="m-0 max-w-[25rem] text-[0.95rem] leading-7 text-slate-700">
-                Practice role-specific technical, behavioral, and HR
-                interviews, find your words, and meet your next opportunity
-                with confidence.
+            <div className="flex max-w-296 flex-col items-start justify-between gap-6 md:flex-row md:items-end">
+              <p className="m-0 max-w-100 text-[0.95rem] leading-7 text-slate-700">
+                Practice role-specific technical, behavioral, and HR interviews,
+                find your words, and meet your next opportunity with confidence.
               </p>
               <a
                 className="group inline-flex min-h-12 items-center justify-center gap-5 rounded-full border border-white/80 bg-white px-6 text-sm font-bold text-slate-950 shadow-lg shadow-slate-900/5 transition hover:-translate-y-0.5 hover:bg-violet-100"
@@ -328,7 +346,7 @@ function App() {
           </SectionHeading>
           <article className="mx-auto mt-14 grid max-w-6xl overflow-hidden rounded-3xl bg-violet-50 nav:grid-cols-[1.1fr_0.9fr]">
             <div
-              className="relative flex min-h-[22rem] items-center justify-center overflow-hidden bg-gradient-to-br from-teal-300 via-sky-200 to-violet-300 p-7 text-slate-950 nav:min-h-[clamp(20rem,48vw,26.25rem)]"
+              className="relative flex min-h-92 items-center justify-center overflow-hidden bg-linear-to-br from-teal-300 via-sky-200 to-violet-300 p-7 text-slate-950 nav:min-h-[clamp(20rem,48vw,26.25rem)]"
               aria-label="Illustration of a practice question"
             >
               <div className="absolute inset-0 opacity-30 [background-image:linear-gradient(to_right,rgba(255,255,255,0.6)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.6)_1px,transparent_1px)] [background-size:2.5rem_2.5rem]" />
@@ -375,8 +393,8 @@ function App() {
               <p className="mt-5 text-[0.95rem] leading-7 text-slate-600">
                 Choose an interview type, work through relevant questions, and
                 get a clearer picture of how you can improve. The first
-                milestone focuses on text-based sessions before voice and
-                resume features.
+                milestone focuses on text-based sessions before voice and resume
+                features.
               </p>
               <a
                 className="mt-5 inline-flex items-center gap-2 border-b border-slate-900 pb-1.5 text-sm font-bold text-slate-900 transition-colors hover:border-violet-600 hover:text-violet-700"
@@ -388,7 +406,7 @@ function App() {
           </article>
         </section>
 
-        <section className="relative overflow-hidden bg-gradient-to-br from-violet-100 via-fuchsia-50 to-teal-100 text-slate-950">
+        <section className="relative overflow-hidden bg-linear-to-br from-violet-100 via-fuchsia-50 to-teal-100 text-slate-950">
           <div className="relative z-10 mx-auto grid max-w-7xl gap-12 px-5 py-24 sm:px-8 md:grid-cols-[0.8fr_1.2fr] md:gap-16 md:py-32 lg:px-[5%]">
             <div className="self-center">
               <Eyebrow>A BETTER WAY TO PREPARE</Eyebrow>
@@ -421,7 +439,10 @@ function App() {
                       {benefit.description}
                     </p>
                   </div>
-                  <span className="text-right text-xl text-violet-700" aria-hidden="true">
+                  <span
+                    className="text-right text-xl text-violet-700"
+                    aria-hidden="true"
+                  >
                     ✳
                   </span>
                 </article>
@@ -457,7 +478,7 @@ function App() {
                 <h3 className="mb-3 font-display text-lg font-bold tracking-tight text-slate-950">
                   {title}
                 </h3>
-                <p className="m-0 max-w-[13rem] text-sm leading-6 text-slate-600">
+                <p className="m-0 max-w-52 text-sm leading-6 text-slate-600">
                   {description}
                 </p>
               </article>
@@ -484,7 +505,7 @@ function App() {
           <div className="mx-auto mt-14 grid max-w-6xl gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {topics.map((topic, index) => (
               <article
-                className={`group flex min-h-[19rem] flex-col overflow-hidden rounded-2xl border border-transparent p-6 transition hover:-translate-y-1 hover:border-violet-300 hover:shadow-xl hover:shadow-slate-900/10 ${topic.style}`}
+                className={`group flex min-h-92 flex-col overflow-hidden rounded-2xl border border-transparent p-6 transition hover:-translate-y-1 hover:border-violet-300 hover:shadow-xl hover:shadow-slate-900/10 ${topic.style}`}
                 key={topic.title}
               >
                 <div className="flex justify-between gap-3 text-[0.58rem] font-bold tracking-[0.12em] text-slate-600">
@@ -516,7 +537,7 @@ function App() {
         <section className={`${sectionShellClass} bg-slate-50`} id="community">
           <SectionHeading
             label="EVERY CAREER CHAPTER"
-            description="There&apos;s no single way to get interview-ready. Find a starting point that makes sense for you."
+            description="There's no single way to get interview-ready. Find a starting point that makes sense for you."
           >
             Made for wherever
             <br />
@@ -527,7 +548,7 @@ function App() {
           <div className="mx-auto mt-14 grid max-w-6xl gap-4 md:grid-cols-3">
             {audiences.map((audience) => (
               <article
-                className="group flex min-h-[23rem] flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white p-6 transition hover:-translate-y-1 hover:border-violet-300 hover:shadow-lg hover:shadow-slate-900/5 focus-within:border-violet-300"
+                className="group flex min-h-92 flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white p-6 transition hover:-translate-y-1 hover:border-violet-300 hover:shadow-lg hover:shadow-slate-900/5 focus-within:border-violet-300"
                 key={audience.number}
               >
                 <div className="flex justify-between text-[0.58rem] font-bold tracking-[0.13em] text-slate-500">
@@ -535,11 +556,11 @@ function App() {
                   <span>{audience.number}</span>
                 </div>
                 <div
-                  className="relative mx-auto my-9 grid size-28 place-items-center rounded-full border border-violet-200 bg-gradient-to-br from-teal-200 via-violet-200 to-orange-100 text-violet-950 shadow-md shadow-violet-900/10"
+                  className="relative mx-auto my-9 grid size-28 place-items-center rounded-full border border-violet-200 bg-linear-to-br from-teal-200 via-violet-200 to-orange-100 text-violet-950 shadow-md shadow-violet-900/10"
                   aria-hidden="true"
                 >
-                  <div className="absolute inset-[-0.7rem] rotate-[-28deg] rounded-[50%] border border-violet-300/80" />
-                  <div className="absolute inset-[-0.7rem] rotate-[28deg] rounded-[50%] border border-teal-400/70" />
+                  <div className="absolute inset-[-0.7rem] rotate-28 rounded-[50%] border border-violet-300/80" />
+                  <div className="absolute inset-[-0.7rem] rotate-28 rounded-[50%] border border-teal-400/70" />
                   <span className="font-display text-xl font-extrabold tracking-tight">
                     {audience.number}
                   </span>
@@ -573,7 +594,7 @@ function App() {
           id="contact"
         >
           <div
-            className="pointer-events-none absolute -right-[8%] -top-[35%] size-[65%] rotate-[-25deg] rounded-full border border-violet-300/50"
+            className="pointer-events-none absolute right-[8%] top-[35%] size-[65%] rotate-[-25deg] rounded-full border border-violet-300/50"
             aria-hidden="true"
           >
             <div className="absolute inset-[10%] rotate-12 rounded-full border border-violet-300/40" />
@@ -591,16 +612,16 @@ function App() {
               </h2>
               <p className="mt-5 max-w-lg text-[0.95rem] leading-7 text-slate-700">
                 Choose a target role and interview type, then work through
-                questions one at a time. Your first practice session starts
-                with text-based interviews.
+                questions one at a time. Your first practice session starts with
+                text-based interviews.
               </p>
             </div>
-            <div className="relative min-h-[23rem] overflow-hidden rounded-2xl bg-gradient-to-br from-lime-100 via-violet-100 to-sky-200 p-7 text-slate-950 sm:p-8">
+            <div className="relative min-h-92 overflow-hidden rounded-2xl bg-linear-to-br from-lime-100 via-violet-100 to-sky-200 p-7 text-slate-950 sm:p-8">
               <div className="absolute -bottom-28 -right-16 size-80 rounded-full border border-violet-400/30 shadow-[0_0_0_1.5rem_rgba(109,83,151,0.05),0_0_0_3rem_rgba(109,83,151,0.04)]" />
               <span className="relative z-10 text-[0.56rem] font-bold tracking-[0.13em] text-slate-600">
                 YOUR NEXT MOCK INTERVIEW STARTS HERE
               </span>
-              <div className="relative z-10 mb-5 mt-10 grid size-[4.5rem] place-items-center rounded-full bg-slate-900 font-display text-xl font-extrabold tracking-tight text-white">
+              <div className="relative z-10 mb-5 mt-10 grid size-18 place-items-center rounded-full bg-slate-900 font-display text-xl font-extrabold tracking-tight text-white">
                 IA
                 <span className="absolute ml-16 -mt-16 text-2xl text-violet-700">
                   ✳
@@ -627,7 +648,7 @@ function App() {
         <div className="mx-auto grid max-w-7xl gap-10 border-b border-white/15 pb-12 sm:grid-cols-2 lg:grid-cols-[1.2fr_0.65fr_0.65fr]">
           <div>
             <Brand />
-            <p className="my-4 max-w-[21rem] text-sm leading-6 text-slate-300">
+            <p className="my-4 max-w-84] text-sm leading-6 text-slate-300">
               AI-powered mock interviews to help you prepare for the roles you
               want.
             </p>
@@ -654,7 +675,10 @@ function App() {
             href="#home"
           >
             BACK TO TOP{" "}
-            <span className="text-base text-violet-300 transition-transform group-hover:-translate-y-1" aria-hidden="true">
+            <span
+              className="text-base text-violet-300 transition-transform group-hover:-translate-y-1"
+              aria-hidden="true"
+            >
               ↑
             </span>
           </a>
