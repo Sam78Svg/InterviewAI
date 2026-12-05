@@ -144,10 +144,10 @@ function SectionHeading({ label, children, description }) {
   );
 }
 
-function Brand({ onClick }) {
+function Brand({ onClick },fontColor) {
   return (
     <a
-      className="whitespace-nowrap font-display text-2xl font-extrabold tracking-[-0.09em] text-slate-950"
+      className={`whitespace-nowrap font-display text-2xl font-extrabold tracking-[-0.09em] ${fontColor}`}
       href="#home"
       onClick={onClick}
       aria-label="InterviewAI home"
@@ -204,7 +204,7 @@ function App() {
         className="fixed inset-x-0 top-0 z-30 flex h-18 items-center justify-between border-b border-white/80 bg-white/90 px-5 text-slate-900 shadow-sm backdrop-blur-xl max-[380px]:px-3.5 nav:grid nav:h-22 nav:grid-cols-[1fr_auto_1fr] nav:gap-7 nav:px-[5%]"
         ref={headerRef}
       >
-        <Brand onClick={closeMenu} />
+        <Brand onClick={closeMenu} fontColor="text-slate-950" />
         <nav
           className={`${menuOpen ? "flex" : "hidden"} absolute right-3 top-[calc(100%+0.5rem)] z-30 max-h-[calc(100svh-6rem)] w-[calc(100vw-1.5rem)] flex-col gap-0 overflow-y-auto overscroll-contain rounded-3xl border border-white/80 bg-white/95 p-5 text-slate-900 shadow-2xl backdrop-blur-xl max-sm:right-3.25 max-sm:w-[calc(100vw-26px)] nav:static nav:flex nav:max-h-none nav:w-auto nav:flex-row nav:items-center nav:justify-self-center nav:gap-[clamp(1.125rem,2.7vw,2.875rem)] nav:overflow-visible nav:rounded-none nav:border-0 nav:bg-transparent nav:p-0 nav:shadow-none nav:backdrop-blur-none`}
           id="site-navigation"
@@ -647,7 +647,7 @@ function App() {
       <footer className="bg-slate-950 px-5 pb-6 pt-14 text-white sm:px-8 lg:px-[5%]">
         <div className="mx-auto grid max-w-7xl gap-10 border-b border-white/15 pb-12 sm:grid-cols-2 lg:grid-cols-[1.2fr_0.65fr_0.65fr]">
           <div>
-            <Brand />
+            <Brand fontColor="text-white" />
             <p className="my-4 max-w-84] text-sm leading-6 text-slate-300">
               AI-powered mock interviews to help you prepare for the roles you
               want.
