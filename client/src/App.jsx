@@ -622,7 +622,7 @@ function App() {
                 YOUR NEXT MOCK INTERVIEW STARTS HERE
               </span>
               <div className="relative z-10 mb-5 mt-10 grid size-18 place-items-center rounded-full bg-slate-900 font-display text-xl font-extrabold tracking-tight text-white">
-                IA
+                AI
                 <span className="absolute ml-16 -mt-16 text-2xl text-violet-700">
                   ✳
                 </span>
