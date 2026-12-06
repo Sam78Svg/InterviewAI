@@ -120,7 +120,7 @@ const ui = {
     "inline-flex min-h-12 items-center justify-center gap-3 rounded-xl border border-violet-700 bg-violet-700 px-[22px] text-[0.83rem] font-bold text-white transition hover:-translate-y-0.5 hover:border-violet-800 hover:bg-violet-800 hover:shadow-lg active:translate-y-0 active:shadow-sm focus-visible:bg-violet-800 max-[640px]:min-h-11 max-[640px]:gap-2 max-[640px]:px-[13px] max-[640px]:text-[0.69rem] max-[380px]:min-h-[42px] max-[380px]:gap-[7px] max-[380px]:px-[10px]",
   "header-arrow": "transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5",
   "menu-button":
-    "hidden size-[50px] flex-col items-center justify-center gap-1.5 rounded-full border border-violet-200 bg-white text-[#18171f] transition hover:bg-violet-50 max-[900px]:flex max-[640px]:size-11 max-[380px]:size-[42px]",
+    "hidden size-[50px] flex-col items-center justify-center gap-1.5 rounded-full border border-violet-200 bg-white text-[#18171f] transition hover:bg-violet-50 max-[900px]:flex max-[640px]:size-11 max-[380px]:size-11",
   "menu-button-open": "bg-violet-100",
   "menu-line": "h-px w-[18px] bg-current transition-transform",
   "menu-line-first-open": "translate-y-[3.5px] rotate-45",
