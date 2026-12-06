@@ -284,7 +284,7 @@ const ui = {
     "mt-[27px] text-center text-[0.58rem] font-bold tracking-[0.15em] text-slate-600 max-[640px]:mx-auto max-[640px]:mt-[23px] max-[640px]:max-w-[280px] max-[640px]:text-[0.5rem] max-[640px]:leading-[1.7]",
   community: "bg-violet-50 py-[127px] pb-[140px] max-[640px]:py-[85px]",
   "audience-grid":
-    "mx-auto mt-[68px] grid max-w-[1320px] grid-cols-3 gap-[17px] max-[900px]:gap-3 max-[640px]:mt-[42px] max-[640px]:grid-cols-1",
+    "mx-auto mt-[68px] grid max-w-[1320px] grid-cols-3 gap-[17px] max-[900px]:gap-3 max-[760px]:grid-cols-2 max-[640px]:mt-[42px] max-[640px]:grid-cols-1",
   "audience-card":
     "group relative flex min-h-[390px] flex-col overflow-hidden rounded-[14px] border border-violet-100 bg-white p-[26px] transition hover:-translate-y-[3px] hover:border-violet-300 hover:shadow-lg focus-within:border-violet-300 focus-within:shadow-lg max-[900px]:p-5 max-[640px]:min-h-[355px] max-[640px]:p-[23px]",
   "audience-card-top":
