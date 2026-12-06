@@ -343,7 +343,7 @@ const ui = {
   "footer-nav-heading":
     "mb-1 text-[0.56rem] font-bold tracking-[0.14em] text-slate-600",
   "footer-link":
-    "text-[0.82rem] text-slate-700 transition hover:text-violet-700 max-[640px]:text-[0.77rem]",
+    "text-[0.82rem] text-slate-700 transition hover:text-violet-700 max-[640px]:py-[5px] max-[640px]:text-[0.77rem]",
   "back-top":
     "flex items-start justify-end gap-3 text-[0.56rem] font-bold tracking-[0.14em] text-slate-600 transition hover:text-violet-700 max-[640px]:self-end max-[640px]:text-[0.49rem]",
   "back-top-arrow":
