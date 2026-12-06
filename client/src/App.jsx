@@ -269,7 +269,7 @@ const ui = {
   "topic-card-top":
     "flex justify-between gap-2 text-[0.55rem] font-bold tracking-[0.12em] text-slate-700",
   "topic-symbol":
-    "flex flex-1 items-center justify-center font-serif text-[5rem] leading-none text-violet-700 [text-shadow:0_8px_35px_#644c9622] max-[640px]:text-[4.1rem]",
+    "flex flex-1 items-center justify-center font-serif text-[5rem] leading-none text-violet-700 [text-shadow:0_8px_35px_#644c9622] transition-transform duration-300 group-hover:scale-110 motion-reduce:transition-none motion-reduce:group-hover:scale-100 max-[640px]:text-[4.1rem]",
   "topic-symbol-blue": "text-sky-700",
   "topic-symbol-green": "text-emerald-700",
   "topic-symbol-amber": "text-amber-800",
