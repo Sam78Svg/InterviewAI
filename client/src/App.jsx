@@ -117,7 +117,7 @@ const ui = {
   "brand-dot": "text-violet-600 not-italic",
   "header-actions": "flex items-center justify-self-end gap-3 max-[380px]:gap-[7px]",
   "header-cta":
-    "inline-flex min-h-12 items-center justify-center gap-3 rounded-xl border border-violet-700 bg-violet-700 px-[22px] text-[0.83rem] font-bold text-white transition hover:-translate-y-0.5 hover:border-violet-800 hover:bg-violet-800 hover:shadow-lg focus-visible:bg-violet-800 max-[640px]:min-h-11 max-[640px]:gap-2 max-[640px]:px-[13px] max-[640px]:text-[0.69rem] max-[380px]:min-h-[42px] max-[380px]:gap-[7px] max-[380px]:px-[10px]",
+    "inline-flex min-h-12 items-center justify-center gap-3 rounded-xl border border-violet-700 bg-violet-700 px-[22px] text-[0.83rem] font-bold text-white transition hover:-translate-y-0.5 hover:border-violet-800 hover:bg-violet-800 hover:shadow-lg active:translate-y-0 active:shadow-sm focus-visible:bg-violet-800 max-[640px]:min-h-11 max-[640px]:gap-2 max-[640px]:px-[13px] max-[640px]:text-[0.69rem] max-[380px]:min-h-[42px] max-[380px]:gap-[7px] max-[380px]:px-[10px]",
   "header-arrow": "transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5",
   "menu-button":
     "hidden size-[50px] flex-col items-center justify-center gap-1.5 rounded-full border border-violet-200 bg-white text-[#18171f] transition hover:bg-violet-50 max-[900px]:flex max-[640px]:size-11 max-[380px]:size-[42px]",
@@ -170,7 +170,7 @@ const ui = {
   "hero-description":
     "m-0 max-w-[390px] text-base leading-[1.7] text-slate-700 max-[640px]:max-w-[310px] max-[640px]:text-[0.9rem]",
   "pill-button":
-    "group inline-flex min-h-12 items-center justify-center gap-[22px] rounded-full border border-slate-900/10 bg-white px-[23px] text-[0.83rem] font-bold text-[#18171f] shadow-md transition hover:-translate-y-0.5 hover:bg-violet-100 focus-visible:bg-violet-100 max-[640px]:min-h-[45px] max-[640px]:gap-[15px] max-[640px]:px-[17px] max-[640px]:text-[0.76rem]",
+    "group inline-flex min-h-12 items-center justify-center gap-[22px] rounded-full border border-slate-900/10 bg-white px-[23px] text-[0.83rem] font-bold text-[#18171f] shadow-md transition hover:-translate-y-0.5 hover:bg-violet-100 active:translate-y-0 active:shadow-sm focus-visible:bg-violet-100 max-[640px]:min-h-[45px] max-[640px]:gap-[15px] max-[640px]:px-[17px] max-[640px]:text-[0.76rem]",
   "pill-light":
     "!bg-violet-700 !text-white hover:!bg-violet-800 focus-visible:!bg-violet-800",
   "link-arrow": "transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5",
