@@ -162,7 +162,7 @@ const ui = {
   "eyebrow-dot": "inline-block size-[7px] shrink-0 rounded-full bg-violet-500",
   "eyebrow-dot-last": "ml-px bg-violet-700",
   "hero-title":
-    "my-6 font-display text-[clamp(4.3rem,9.5vw,9.1rem)] font-extrabold leading-[0.89] tracking-[-0.083em] max-[900px]:text-[clamp(4.2rem,12vw,7.3rem)] max-[640px]:my-[23px] max-[640px]:mb-[25px] max-[640px]:text-[clamp(3.65rem,14.5vw,5.6rem)]",
+    "my-6 font-display text-[clamp(4.3rem,9.5vw,9.1rem)] font-extrabold leading-[0.89] tracking-[-0.083em] max-[900px]:text-[clamp(4.2rem,12vw,7.3rem)] max-[640px]:my-[23px] max-[640px]:mb-[25px] max-[640px]:text-[clamp(3.2rem,14.5vw,5.6rem)]",
   italic:
     "font-serif font-normal italic tracking-[-0.07em]",
   "hero-bottom":
