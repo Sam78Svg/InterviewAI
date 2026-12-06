@@ -709,7 +709,7 @@ function App() {
             </div>
             <div className={cx("contact-card")}>
               <span className={cx("contact-label")}>YOUR NEXT MOCK INTERVIEW STARTS HERE</span>
-              <div className={cx("contact-mark")} aria-hidden="true">IA<span className={cx("contact-mark-icon")}>✳</span></div>
+              <div className={cx("contact-mark")} aria-hidden="true">AI<span className={cx("contact-mark-icon")}>✳</span></div>
               <h3 className={cx("contact-card-title")}>Build confidence one interview at a time.</h3>
               <a className={`${cx("pill-button", "contact-button")} group`} href="#topics">
                 Explore interview topics <span className={cx("link-arrow")} aria-hidden="true">↗</span>
