@@ -167,12 +167,13 @@ InterviewAI/
 ├── Client/
 │   ├── public/             # Static public assets
 │   ├── src/
-│   │   ├── App.jsx         # Landing page sections and navigation behavior
-│   │   ├── App.css         # Landing page layout and component styling
-│   │   ├── index.css       # Global styles and typography
+│   │   ├── App.jsx         # Landing page sections, navigation, and Tailwind utilities
+│   │   ├── app.css         # Tailwind import and global base styles
 │   │   └── main.jsx        # React application entry point
+│   ├── package.json        # Frontend dependencies and scripts
+│   ├── package-lock.json   # Locked frontend dependency versions
 │   ├── index.html          # Page metadata and HTML mount point
-│   └── vite.config.js      # Vite and React configuration
+│   └── vite.config.js      # Vite, React, and Tailwind configuration
 ├── Server/
 │   └── src/
 │       ├── app.js          # Express app, CORS, and /api/health route
