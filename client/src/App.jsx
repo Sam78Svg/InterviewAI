@@ -334,7 +334,7 @@ function App() {
               target role and experience.
             </p>
           </div>
-          <article className="mx-auto mt-[74px] grid min-h-[500px] max-w-[1320px] grid-cols-[1.12fr_0.88fr] overflow-hidden rounded-[20px] bg-violet-50 max-[900px]:grid-cols-1 max-[640px]:mt-11 max-[640px]:rounded-[14px]">
+          <article className="mx-auto mt-[74px] grid min-h-[500px] max-w-[1320px] grid-cols-[1.12fr_0.88fr] overflow-hidden rounded-[20px] border border-violet-100 bg-violet-50 shadow-sm max-[900px]:grid-cols-1 max-[640px]:mt-11 max-[640px]:rounded-[14px]">
             <div
               className="relative flex min-h-[500px] items-center justify-center overflow-hidden bg-[radial-gradient(ellipse_at_50%_30%,#ddd6fe_0%,transparent_48%),linear-gradient(145deg,#ede9fe,#f8fafc_75%)] text-[#18171f] before:absolute before:inset-0 before:bg-[linear-gradient(#8b5cf61a_1px,transparent_1px),linear-gradient(90deg,#8b5cf61a_1px,transparent_1px)] before:bg-[size:48px_48px] before:opacity-60 max-[900px]:min-h-[clamp(320px,48vw,420px)] max-[640px]:min-h-[370px]"
               aria-label="Illustration of a practice question"
