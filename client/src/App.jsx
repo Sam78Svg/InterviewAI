@@ -229,7 +229,7 @@ function App() {
               </span>
             </a>
           ))}
-          <a className="hidden max-[900px]:mt-[18px] max-[900px]:flex max-[900px]:items-center max-[900px]:justify-between max-[900px]:rounded-full max-[900px]:bg-violet-700 max-[900px]:px-[18px] max-[900px]:py-[15px] max-[900px]:text-[0.82rem] max-[900px]:font-bold max-[900px]:text-white" href="#topics" onClick={closeMenu}>
+          <a className="hidden max-[900px]:mt-[18px] max-[900px]:flex max-[900px]:items-center max-[900px]:justify-between max-[900px]:rounded-full max-[900px]:bg-violet-700 max-[900px]:px-[18px] max-[900px]:py-[15px] max-[900px]:text-[0.82rem] max-[900px]:font-bold max-[900px]:text-white max-[900px]:transition-colors max-[900px]:hover:bg-violet-800 max-[900px]:active:bg-violet-900 max-[900px]:focus-visible:bg-violet-800" href="#topics" onClick={closeMenu}>
             Explore interview topics <span aria-hidden="true">↗</span>
           </a>
         </nav>
