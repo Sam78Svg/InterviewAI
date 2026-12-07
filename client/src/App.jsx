@@ -386,7 +386,7 @@ function App() {
                 milestone focuses on text-based sessions before voice and resume
                 features.
               </p>
-              <a className="group mt-[18px] inline-flex items-center gap-2.5 border-b border-[#18171f] pb-[7px] text-[0.86rem] font-bold group" href="#process">
+              <a className="group mt-[18px] inline-flex items-center gap-2.5 border-b border-[#18171f] pb-[7px] text-[0.86rem] font-bold transition-colors hover:border-violet-700 hover:text-violet-700 focus-visible:border-violet-700 focus-visible:text-violet-700 group" href="#process">
                 See how it works{" "}
                 <span className={commonClasses.linkArrow} aria-hidden="true">
                   ↗
