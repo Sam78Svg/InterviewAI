@@ -535,7 +535,7 @@ function App() {
                   <span>{audience.tag}</span>
                   <span>{audience.number}</span>
                 </div>
-                <div className="relative my-9 grid size-[116px] shrink-0 place-items-center self-center rounded-full border border-violet-200 bg-[radial-gradient(circle_at_35%_30%,#c4b5fd,#8b5cf6_65%,#6d28d9)] text-white shadow-lg before:absolute before:h-[43px] before:w-[142px] before:rotate-[36deg] before:rounded-[50%] before:border before:border-violet-400 after:absolute after:h-[43px] after:w-[142px] after:-rotate-[36deg] after:rounded-[50%] after:border after:border-violet-300 max-[640px]:my-[30px] max-[640px]:mb-6" aria-hidden="true">
+                <div className="relative my-9 grid size-[116px] shrink-0 place-items-center self-center rounded-full border border-violet-200 bg-[radial-gradient(circle_at_35%_30%,#c4b5fd,#8b5cf6_65%,#6d28d9)] text-white shadow-lg transition-transform group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100 before:absolute before:h-[43px] before:w-[142px] before:rotate-[36deg] before:rounded-[50%] before:border before:border-violet-400 after:absolute after:h-[43px] after:w-[142px] after:-rotate-[36deg] after:rounded-[50%] after:border after:border-violet-300 max-[640px]:my-[30px] max-[640px]:mb-6" aria-hidden="true">
                   <span className="z-[1] font-display text-[1.4rem] font-extrabold tracking-[-0.08em]">
                     {audience.number}
                   </span>
