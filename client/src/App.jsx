@@ -634,7 +634,7 @@ function App() {
               </a>
             ))}
           </div>
-          <a className="flex items-start justify-end gap-3 text-[0.56rem] font-bold tracking-[0.14em] text-slate-600 transition hover:text-violet-700 max-[640px]:self-end max-[640px]:text-[0.49rem] group" href="#home">
+          <a className="flex items-start justify-end gap-3 text-[0.56rem] font-bold tracking-[0.14em] text-slate-600 transition hover:text-violet-700 max-[640px]:min-h-11 max-[640px]:items-center max-[640px]:self-end max-[640px]:text-[0.49rem] group" href="#home">
             BACK TO TOP{" "}
             <span className="text-[0.9rem] text-violet-700 transition-transform group-hover:-translate-y-0.5" aria-hidden="true">
               ↑
