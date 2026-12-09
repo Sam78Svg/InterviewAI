@@ -245,7 +245,7 @@ function App() {
             </span>
           </a>
           <button
-            className={`hidden size-[50px] flex-col items-center justify-center gap-1.5 rounded-full border border-violet-200 bg-white text-[#18171f] transition hover:bg-violet-50 active:scale-95 max-[900px]:flex max-[640px]:size-11 max-[380px]:size-11 ${menuOpen ? "bg-violet-100" : ""}`}
+            className={`hidden size-[50px] flex-col items-center justify-center gap-1.5 rounded-full border border-violet-200 bg-white text-[#18171f] transition hover:bg-violet-50 active:scale-95 max-[900px]:flex max-[640px]:size-11 max-[380px]:size-11 ${menuOpen ? "border-violet-400 bg-violet-100 shadow-sm" : ""}`}
             aria-label={menuOpen ? "Close navigation" : "Open navigation"}
             aria-expanded={menuOpen}
             aria-controls="site-navigation"
