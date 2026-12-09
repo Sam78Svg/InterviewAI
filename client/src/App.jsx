@@ -503,7 +503,7 @@ function App() {
                 </span>
                 <div className="relative z-[1]">
                   <h3 className="mb-[7px] font-display text-[1.43rem] tracking-[-0.055em] max-[640px]:text-[1.3rem]">{topic.title}</h3>
-                  <p className="m-0 max-w-[290px] text-[0.84rem] leading-[1.55] text-slate-700 max-[640px]:max-w-[calc(100%-25px)] max-[640px]:text-[0.8rem]">{topic.description}</p>
+                  <p className="m-0 max-w-[290px] text-pretty text-[0.84rem] leading-[1.55] text-slate-700 max-[640px]:max-w-[calc(100%-25px)] max-[640px]:text-[0.8rem]">{topic.description}</p>
                 </div>
               </article>
             ))}
