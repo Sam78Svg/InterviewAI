@@ -546,7 +546,7 @@ function App() {
                   {audience.description}
                 </p>
                 <a
-                  className="group flex items-center justify-between border-t border-violet-100 pt-[15px] text-[0.77rem] font-bold transition hover:border-violet-300 hover:text-violet-700 group"
+                  className="group flex items-center justify-between border-t border-violet-100 pt-[15px] text-[0.77rem] font-bold transition hover:border-violet-300 hover:text-violet-700 focus-visible:border-violet-300 focus-visible:text-violet-700 group"
                   href="#topics"
                   aria-label={`Explore topics for ${audience.title}`}
                 >
