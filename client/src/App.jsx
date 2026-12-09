@@ -449,10 +449,10 @@ function App() {
               you practice with intention.
             </p>
           </div>
-          <div className="relative mx-auto mt-[95px] grid max-w-[1280px] grid-cols-5 gap-7 max-[900px]:mt-[78px] max-[900px]:grid-cols-3 max-[900px]:gap-x-[22px] max-[900px]:gap-y-[42px] max-[640px]:mt-[60px] max-[640px]:grid-cols-1 max-[640px]:gap-0 max-[640px]:pl-[10px]">
+          <div className="relative mx-auto mt-[95px] grid max-w-[1280px] grid-cols-5 gap-7 max-[900px]:mt-[78px] max-[900px]:grid-cols-2 max-[900px]:gap-x-[22px] max-[900px]:gap-y-[42px] max-[640px]:mt-[60px] max-[640px]:grid-cols-1 max-[640px]:gap-0 max-[640px]:pl-[10px]">
             <div className="absolute left-[9%] right-[9%] top-[11px] h-px bg-violet-200 max-[900px]:hidden max-[640px]:bottom-7 max-[640px]:left-[15px] max-[640px]:right-auto max-[640px]:top-[6px] max-[640px]:block max-[640px]:h-auto max-[640px]:w-px" aria-hidden="true" />
-            {steps.map(([number, title, description]) => (
-              <article className="relative pt-[42px] max-[900px]:border-t max-[900px]:border-violet-200 max-[900px]:pt-7 max-[640px]:min-h-[112px] max-[640px]:border-0 max-[640px]:pb-[22px] max-[640px]:pl-[42px] max-[640px]:pt-0" key={number}>
+            {steps.map(([number, title, description], index) => (
+              <article className={`relative pt-[42px] max-[900px]:border-t max-[900px]:border-violet-200 max-[900px]:pt-7 max-[640px]:min-h-[112px] max-[640px]:border-0 max-[640px]:pb-[22px] max-[640px]:pl-[42px] max-[640px]:pt-0 ${index === steps.length - 1 ? "max-[900px]:col-span-2 max-[900px]:mx-auto max-[900px]:w-1/2 max-[640px]:col-span-1 max-[640px]:w-full" : ""}`} key={number}>
                 <span className="absolute -top-[23px] left-0 text-[0.65rem] font-bold text-violet-700 max-[640px]:top-px">{number}</span>
                 <span className="absolute left-0 top-[5px] size-[13px] rounded-full border-[3px] border-slate-50 bg-violet-600 shadow-[0_0_0_1px_#7c3aed] max-[640px]:top-0" aria-hidden="true" />
                 <h3 className="mb-[11px] font-display text-[1.18rem] tracking-[-0.04em] max-[900px]:text-[1.04rem] max-[640px]:mb-1.5 max-[640px]:text-[1.1rem]">{title}</h3>
