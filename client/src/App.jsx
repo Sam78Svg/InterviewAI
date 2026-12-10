@@ -292,7 +292,7 @@ function App() {
                 find your words, and meet your next opportunity with confidence.
               </p>
               <a
-                className="group inline-flex min-h-12 items-center justify-center gap-[22px] rounded-full border border-slate-900/10 bg-white px-[23px] text-[0.83rem] font-bold text-[#18171f] shadow-md transition hover:-translate-y-0.5 hover:bg-violet-100 active:translate-y-0 active:shadow-sm focus-visible:bg-violet-100 max-[640px]:min-h-[45px] max-[640px]:gap-[15px] max-[640px]:px-[17px] max-[640px]:text-[0.76rem] !bg-violet-700 !text-white hover:!bg-violet-800 focus-visible:!bg-violet-800 group"
+                className="group inline-flex min-h-12 items-center justify-center gap-[22px] rounded-full border border-slate-900/10 bg-white px-[23px] text-[0.83rem] font-bold text-[#18171f] shadow-md transition hover:-translate-y-0.5 hover:bg-violet-100 hover:shadow-lg active:translate-y-0 active:shadow-sm focus-visible:bg-violet-100 max-[640px]:min-h-[45px] max-[640px]:gap-[15px] max-[640px]:px-[17px] max-[640px]:text-[0.76rem] !bg-violet-700 !text-white hover:!bg-violet-800 focus-visible:!bg-violet-800 group"
                 href="#experience"
               >
                 Explore the experience{" "}
