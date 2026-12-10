@@ -358,7 +358,7 @@ function App() {
                 <span className="text-[0.5rem] font-bold tracking-[0.1em] text-violet-700">
                   TECHNICAL · JAVASCRIPT
                 </span>
-                <p className="mt-2.5 font-display text-[0.9rem] font-bold tracking-[-0.035em] max-[640px]:text-[0.78rem]">
+                <p className="mt-2.5 font-display text-[0.9rem] font-bold tracking-[-0.035em] max-[640px]:text-[0.82rem]">
                   How would you explain a closure?
                 </p>
                 <span className="absolute bottom-[13px] right-[15px] text-violet-700" aria-hidden="true">
