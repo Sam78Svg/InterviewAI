@@ -629,7 +629,7 @@ function App() {
           <div className="flex flex-col items-start gap-[13px] max-[640px]:gap-[11px]">
             <span className="mb-1 text-[0.56rem] font-bold tracking-[0.14em] text-slate-600">EXPLORE</span>
             {navigation.slice(0, 4).map(([label, href]) => (
-              <a className="text-[0.82rem] text-slate-700 transition hover:text-violet-700 max-[640px]:inline-flex max-[640px]:min-h-11 max-[640px]:items-center max-[640px]:text-[0.77rem]" href={href} key={href}>
+              <a className="inline-flex min-h-11 items-center text-[0.82rem] text-slate-700 transition hover:text-violet-700 max-[640px]:text-[0.77rem]" href={href} key={href}>
                 {label}
               </a>
             ))}
