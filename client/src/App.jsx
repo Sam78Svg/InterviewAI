@@ -306,7 +306,7 @@ function App() {
             ROLE-BASED · TEXT-FIRST · AI-POWERED
           </span>
           <a
-            className="group absolute bottom-[34px] right-[5%] z-[2] flex items-center gap-3 text-[0.57rem] font-bold tracking-[0.17em] text-slate-600 transition-colors hover:text-violet-700 max-[640px]:bottom-[29px] max-[640px]:left-[22px] max-[640px]:right-auto max-[640px]:text-[0.51rem]"
+            className="group absolute bottom-[34px] right-[5%] z-[2] flex min-h-11 items-center gap-3 text-[0.57rem] font-bold tracking-[0.17em] text-slate-600 transition-colors hover:text-violet-700 max-[640px]:bottom-[29px] max-[640px]:left-[22px] max-[640px]:right-auto max-[640px]:text-[0.51rem]"
             href="#experience"
             aria-label="Scroll to experience"
           >
