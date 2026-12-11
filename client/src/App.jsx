@@ -217,7 +217,7 @@ function App() {
           </div>
           {navigation.map(([label, href], index) => (
             <a
-              className="inline-flex items-center py-2.5 text-[0.91rem] font-semibold text-slate-700 transition hover:text-violet-700 focus-visible:text-violet-700 min-[901px]:hover:underline min-[901px]:hover:decoration-violet-300 min-[901px]:hover:underline-offset-[7px] max-[900px]:grid max-[900px]:grid-cols-[35px_1fr_20px] max-[900px]:border-t max-[900px]:border-violet-100 max-[900px]:py-[15px] max-[900px]:font-display max-[900px]:text-[1.1rem] max-[900px]:text-[#18171f] max-[900px]:hover:rounded-lg max-[900px]:hover:bg-violet-50 max-[640px]:py-[14px] max-[640px]:text-base group"
+              className="inline-flex items-center py-2.5 text-[0.91rem] font-semibold text-slate-700 transition hover:text-violet-700 focus-visible:text-violet-700 min-[901px]:hover:underline min-[901px]:hover:decoration-violet-300 min-[901px]:hover:underline-offset-[7px] min-[901px]:focus-visible:underline min-[901px]:focus-visible:decoration-violet-300 min-[901px]:focus-visible:underline-offset-[7px] max-[900px]:grid max-[900px]:grid-cols-[35px_1fr_20px] max-[900px]:border-t max-[900px]:border-violet-100 max-[900px]:py-[15px] max-[900px]:font-display max-[900px]:text-[1.1rem] max-[900px]:text-[#18171f] max-[900px]:hover:rounded-lg max-[900px]:hover:bg-violet-50 max-[640px]:py-[14px] max-[640px]:text-base group"
               href={href}
               onClick={closeMenu}
               key={href}
