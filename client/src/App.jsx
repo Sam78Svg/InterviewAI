@@ -279,7 +279,7 @@ function App() {
               <span className={commonClasses.eyebrowDot} /> AI MOCK INTERVIEWS ·
               PRACTICE WITH PURPOSE
             </p>
-            <h1 className="my-6 font-display text-[clamp(4.3rem,9.5vw,9.1rem)] font-extrabold leading-[0.89] tracking-[-0.083em] max-[900px]:text-[clamp(4.2rem,12vw,7.3rem)] max-[640px]:my-[23px] max-[640px]:mb-[25px] max-[640px]:text-[clamp(3.2rem,14.5vw,5.6rem)]">
+            <h1 className="my-6 font-display text-[clamp(4.3rem,9.5vw,9.1rem)] font-extrabold leading-[0.89] tracking-[-0.083em] max-[900px]:text-[clamp(4.2rem,12vw,7.3rem)] max-[640px]:my-[23px] max-[640px]:mb-[25px] max-[640px]:text-[clamp(3.2rem,14.5vw,5.6rem)] max-[380px]:text-[clamp(2.7rem,13vw,3rem)]">
               YOUR NEXT
               <br />
               INTERVIEW
