@@ -52,6 +52,11 @@
     cursor: pointer;
   }
 
+  button:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+  }
+
   button:focus-visible,
   a:focus-visible {
     outline: 3px solid #6f52a6;
