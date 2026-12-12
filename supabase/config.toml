@@ -1,0 +1,4 @@
+project_id = "interviewai"
+
+[api]
+schemas = ["public", "graphql_public", "InterviewAi Codebase"]

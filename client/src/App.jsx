@@ -229,14 +229,14 @@ function App() {
               </span>
             </a>
           ))}
-          <a className="group hidden max-[900px]:mt-[18px] max-[900px]:flex max-[900px]:items-center max-[900px]:justify-between max-[900px]:rounded-full max-[900px]:bg-violet-700 max-[900px]:px-[18px] max-[900px]:py-[15px] max-[900px]:text-[0.82rem] max-[900px]:font-bold max-[900px]:text-white max-[900px]:transition-colors max-[900px]:hover:bg-violet-800 max-[900px]:active:bg-violet-900 max-[900px]:focus-visible:bg-violet-800" href="#topics" onClick={closeMenu}>
+          <a className="group hidden max-[900px]:mt-[18px] max-[900px]:flex max-[900px]:items-center max-[900px]:justify-between max-[900px]:rounded-full max-[900px]:bg-violet-700 max-[900px]:px-[18px] max-[900px]:py-[15px] max-[900px]:text-[0.82rem] max-[900px]:font-bold max-[900px]:text-white max-[900px]:transition-colors max-[900px]:hover:bg-violet-800 max-[900px]:active:bg-violet-900 max-[900px]:focus-visible:bg-violet-800" href="/login" onClick={closeMenu}>
             Explore interview topics <span className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden="true">↗</span>
           </a>
         </nav>
         <div className="flex items-center justify-self-end gap-3 max-[380px]:gap-[7px]">
           <a
             className="inline-flex min-h-12 items-center justify-center gap-3 rounded-xl border border-violet-700 bg-violet-700 px-[22px] text-[0.83rem] font-bold text-white transition hover:-translate-y-0.5 hover:border-violet-800 hover:bg-violet-800 hover:shadow-lg active:translate-y-0 active:shadow-sm focus-visible:bg-violet-800 max-[640px]:min-h-11 max-[640px]:gap-2 max-[640px]:px-[13px] max-[640px]:text-[0.69rem] max-[380px]:min-h-[42px] max-[380px]:gap-[7px] max-[380px]:px-[10px] group"
-            href="#topics"
+            href="/login"
             aria-label="Get started with interview practice"
           >
             Get started{" "}
@@ -547,7 +547,7 @@ function App() {
                 </p>
                 <a
                   className="group flex items-center justify-between border-t border-violet-100 pt-[15px] text-[0.77rem] font-bold transition hover:border-violet-300 hover:text-violet-700 focus-visible:border-violet-300 focus-visible:text-violet-700 max-[640px]:min-h-11 group"
-                  href="#topics"
+                  href="/login"
                   aria-label={`Explore topics for ${audience.title}`}
                 >
                   Explore topics{" "}

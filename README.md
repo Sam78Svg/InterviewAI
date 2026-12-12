@@ -4,13 +4,13 @@
 
 ### Practice with purpose. Prepare for what's next.
 
-An early-stage project for role-focused mock interview practice, built with React, Vite, and Express.
+A role-focused mock interview practice app built with React, Vite, Express, Supabase, and Gemini.
 
 [Get started](#-get-started) · [Explore the app](#-how-to-use-the-current-app) · [API](#-run-and-check-the-api)
 
 </div>
 
-> **Project status:** The current frontend is a responsive, informational landing page. It demonstrates the product concept and navigation; interview sessions, AI-generated questions or feedback, accounts, and progress tracking are **not implemented yet**. The Express API currently provides a health-check endpoint only.
+> **Project status:** InterviewAI includes a responsive landing page, authentication, dashboard, interview setup, evaluated text-chat sessions, skip/next actions, history, profile settings, Supabase persistence, and Gemini integration with local fallbacks. Apply the database migration and expose the custom schema in Supabase before using the live database. Gemini evaluation requires `GEMINI_API_KEY`.
 
 ## Contents
 
@@ -33,12 +33,12 @@ The current site introduces that concept with sections about the practice experi
 
 ## ✨ What you can do today
 
-| Available in this version | Planned, not available yet |
+| Available in this version | Requires external configuration |
 | --- | --- |
-| Browse the responsive landing page on desktop and mobile. | Create or sign in to an account. |
-| Use the navigation links to jump to page sections. | Start or save a mock interview session. |
-| Explore example topics such as JavaScript, React, backend, system design, problem solving, and behavioral interviews. | Generate interview questions or receive AI feedback. |
-| Start the Express server and check its health endpoint. | View interview history or track progress. |
+| Browse the responsive landing page on desktop and mobile. | Apply the database migration and expose the custom schema in Supabase. |
+| Configure sessions, submit answers for feedback, skip, and advance with Next. | Content-aware AI feedback requires a Gemini API key. |
+| Review interview history, chat transcripts, evaluations, and reports. | Production hosting requires Vercel and Render configuration. |
+| Create an account and edit a candidate profile. |  |
 
 ## 🚀 Get started
 
@@ -79,7 +79,7 @@ Open the local address printed by Vite, normally <http://localhost:5173>. Keep t
 
 ### 3. (Optional) Start the API
 
-The landing page does not currently call the API, but you can run it separately to check the backend scaffold. Open a **second terminal** in the repository root and run:
+The frontend uses the API for authentication and interview workflows. Start the backend in a **second terminal** from the repository root:
 
 ```sh
 npm run server
@@ -89,7 +89,7 @@ The API listens on port `5000` by default. Keep this terminal open too; stop it 
 
 ## 🧭 How to use the current app
 
-This version is a single-page product introduction, not an interview simulator. Use the header or scroll through the page:
+Use the landing page to explore the product, then select **Get started** to register or sign in. Configure a session and submit an answer to see the evaluation and suggested answer. Select **Next question** to advance; skipping also waits for the Next action. Interview history and profile details are available in the workspace.
 
 | Navigation item | Page section |
 | --- | --- |
@@ -99,9 +99,7 @@ This version is a single-page product introduction, not an interview simulator. 
 | **Team** | Information for candidates at different career stages. |
 | **Contact** | A get-started callout and links back to topics. |
 
-The header's **Get started** and **Explore interview topics** links take you to the topics section. On narrower screens, open the menu with its menu button; select a link to jump to that section. The footer provides section links and a **Back to top** link.
-
-The process, feedback, and practice examples on the page explain the intended product experience. They do not start a live session or submit data.
+The header navigation and footer link to the landing-page sections. On narrower screens, open the menu with its menu button.
 
 ## 🔌 Run and check the API
 
@@ -116,11 +114,15 @@ Expected response:
 ```json
 {
   "success": true,
+  "data": {
+    "status": "healthy",
+    "demoMode": true
+  },
   "message": "InterviewAI server is running"
 }
 ```
 
-This is currently the only API route. The server uses Express, JSON request parsing, and CORS; database and AI integrations are not connected.
+The versioned API is under `/api/v1`; `/api/v1/ready` checks whether the Supabase schema is reachable. Without configured Supabase credentials, the API runs in in-memory demo mode.
 
 ## ⚙️ Configuration
 
@@ -130,8 +132,19 @@ The server supports these environment variables:
 | --- | --- | --- |
 | `PORT` | `5000` | Port on which the Express server listens. |
 | `CLIENT_URL` | `http://localhost:5173` | Frontend origin allowed by the server's CORS configuration. |
+| `SUPABASE_URL` | — | Supabase Project API URL (`https://<project-ref>.supabase.co`). |
+| `SUPABASE_SERVICE_ROLE_KEY` | — | Backend-only Supabase service key. Never expose it to the frontend. |
+| `GEMINI_API_KEY` | — | Enables Gemini question generation and answer evaluation. |
+| `GEMINI_MODEL` | `gemini-2.0-flash` | Gemini model used by the backend. |
+| `LOG_LEVEL` | `debug` locally, `info` in production | Structured server logs: `debug`, `info`, `warn`, or `error`. |
 
-For the default local setup, no configuration file or API credentials are required. To change `PORT`, create a `.env` file in the repository root:
+API logs include a request ID, method, path, status, and duration (never request bodies or authorization tokens). Use the response's `X-Request-Id` to match browser API errors with server logs. Gemini fallback and unexpected API errors are also logged; stack traces are limited to development.
+
+The API is limited to 300 requests per IP per 15 minutes. Registration, login, token refresh, and password recovery endpoints additionally allow 10 unsuccessful requests per IP per 15 minutes; successful responses do not count toward this limit. Limits use an in-memory store per API process.
+
+The database migration creates application tables in the quoted PostgreSQL schema `"InterviewAi Codebase"` (not `public`). Apply `supabase/migrations/20261212221932_initial_interviewai.sql`, then add `InterviewAi Codebase` to **Project Settings → API → Exposed schemas** for a hosted project. The allowlist for local Supabase is in `supabase/config.toml`. `SUPABASE_URL` must be the project HTTP(S) API URL, not a PostgreSQL connection string.
+
+Without Supabase and Gemini credentials, the API can still be tried in demo mode, but demo data is in memory and will not persist across restarts. To change `PORT`, create a `.env` file in the repository root:
 
 ```env
 PORT=5001
@@ -206,18 +219,18 @@ The server allows `http://localhost:5173` by default. Set `CLIENT_URL` in the AP
 </details>
 
 <details>
-<summary><strong>I expected an interview session, AI feedback, or a database</strong></summary>
+<summary><strong>The interview API reports DATABASE_NOT_READY</strong></summary>
 
-Those features are part of the planned product, not this current implementation. The interactive elements on the site are navigation links; the only backend endpoint currently available is `/api/health`.
+Apply the SQL migration, then add `InterviewAi Codebase` to the hosted project's exposed API schemas. Check `/api/v1/ready` after changing the Supabase API settings.
 
 </details>
 
 ## 📌 Current limitations
 
-- The frontend is a static React landing page; its content is not backed by a session flow.
-- The server only exposes `GET /api/health`.
-- Although Mongoose is listed as a dependency, the application does not currently connect to MongoDB.
-- No AI provider, authentication, user data storage, or automated test suite is configured yet.
+- Live Supabase persistence requires applying the migration and exposing its custom schema in the hosted Supabase API settings.
+- Without Supabase credentials, demo user and interview data is held in memory and is lost when the server restarts.
+- Gemini answer evaluation requires a valid `GEMINI_API_KEY`; the no-key feedback is explicitly marked as demo evaluation.
+- Scheduling and template endpoints are still in-memory scaffolding.
 
 ---
 
