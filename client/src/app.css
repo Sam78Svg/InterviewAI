@@ -57,6 +57,12 @@
     opacity: 0.6;
   }
 
+  input:not(:disabled):hover,
+  select:not(:disabled):hover,
+  textarea:not(:disabled):hover {
+    border-color: #c4b5e3;
+  }
+
   button:focus-visible,
   a:focus-visible,
   input:focus-visible,
