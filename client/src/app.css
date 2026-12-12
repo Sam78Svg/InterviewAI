@@ -63,6 +63,11 @@
     border-color: #c4b5e3;
   }
 
+  ::placeholder {
+    color: #77727f;
+    opacity: 1;
+  }
+
   button:focus-visible,
   a:focus-visible,
   input:focus-visible,
