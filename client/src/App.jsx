@@ -136,7 +136,7 @@ const commonClasses = {
   sectionLead:
     "mx-auto max-w-[650px] text-pretty text-[1.05rem] leading-[1.75] text-slate-600 max-[640px]:text-[0.91rem] max-[640px]:leading-[1.7]",
   topicCard:
-    "group relative flex min-h-[310px] flex-col overflow-hidden rounded-[14px] border border-white/80 p-[25px] pb-[26px] shadow-sm transition hover:-translate-y-1 hover:border-violet-300 hover:shadow-lg max-[640px]:min-h-[257px] max-[640px]:p-[22px]",
+    "group relative flex min-h-[310px] flex-col overflow-hidden rounded-[14px] border border-white/80 p-[25px] pb-[26px] shadow-sm transition hover:-translate-y-1 hover:border-violet-300 hover:shadow-lg max-[640px]:min-h-[275px] max-[640px]:p-[22px]",
   topicCardColors: {
     violet: "bg-violet-100",
     blue: "bg-sky-100",
