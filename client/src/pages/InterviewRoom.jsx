@@ -121,7 +121,7 @@ export default function InterviewRoom() {
     <div className="mx-auto flex max-w-[1100px] flex-col p-4 md:h-[calc(100vh-72px)] md:p-6">
       <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-violet-100 bg-white px-5 py-4">
         <div><p className="text-xs font-bold uppercase tracking-[0.14em] text-violet-700">Question {questionNumber} of {total}</p><h1 className="mt-1 font-display text-xl font-bold">{interview?.title || "Mock interview"}</h1></div>
-        <div className="flex items-center gap-2"><span className="rounded-lg bg-slate-100 px-3 py-2 text-sm font-bold tabular-nums">{time}</span><button className="rounded-lg border border-slate-200 px-3 py-2 text-sm font-bold" onClick={requestHint}>Hint</button></div>
+        <div className="flex items-center gap-2"><span className={`rounded-lg px-3 py-2 text-sm font-bold tabular-nums ${interview?.status === "in_progress" && seconds <= 60 ? "bg-rose-100 text-rose-900" : interview?.status === "in_progress" && seconds <= 300 ? "bg-amber-100 text-amber-900" : "bg-slate-100 text-slate-800"}`} role="timer" aria-label={interview?.status === "in_progress" && seconds <= 60 ? "One minute or less remaining" : interview?.status === "in_progress" && seconds <= 300 ? "Five minutes or less remaining" : "Time remaining"}>{time}</span><button className="rounded-lg border border-slate-200 px-3 py-2 text-sm font-bold" onClick={requestHint}>Hint</button></div>
       </div>
       <div className="mt-4 flex flex-1 flex-col overflow-hidden rounded-2xl border border-violet-100 bg-white">
         <div className="flex-1 overflow-y-auto p-5 md:p-7">
