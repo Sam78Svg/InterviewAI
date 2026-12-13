@@ -19,7 +19,7 @@ export default function Dashboard() {
     <div className="mx-auto max-w-[1200px] p-5 md:p-8">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div><p className="text-xs font-bold uppercase tracking-[0.16em] text-violet-700">Your workspace</p><h1 className="mt-2 font-display text-4xl font-extrabold tracking-[-0.06em]">Keep your momentum.</h1></div>
-        <Link className="rounded-xl bg-violet-700 px-5 py-3 text-sm font-bold text-white" to="/interview/setup">Start interview</Link>
+        <Link className="rounded-xl bg-violet-700 px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-violet-800 focus-visible:outline-offset-4 active:bg-violet-900" to="/interview/setup">Start interview</Link>
       </div>
       <div className="mt-8 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
         {cards.map(([label, value]) => <article className="rounded-2xl border border-violet-100 bg-white p-5" key={label}><p className="text-sm font-semibold text-slate-500">{label}</p><strong className="mt-3 block font-display text-3xl tracking-[-0.05em]">{value}</strong></article>)}
