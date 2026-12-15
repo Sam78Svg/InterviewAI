@@ -26,7 +26,7 @@ function Shell({ children }) {
         <Link className="mb-9 block px-2 font-display text-2xl font-extrabold tracking-[-0.08em]" to="/">interview<span className="text-violet-700">AI</span>.</Link>
         <nav className="space-y-1">
           {nav.map(([to, label]) => (
-            <NavLink key={to} to={to} onClick={() => setOpen(false)} className={({ isActive }) => `block rounded-xl px-3 py-3 text-sm font-semibold ${isActive ? "bg-violet-100 text-violet-800" : "text-slate-600 hover:bg-slate-100"}`}>{label}</NavLink>
+            <NavLink key={to} to={to} onClick={() => setOpen(false)} className={({ isActive }) => `block rounded-xl px-3 py-3 text-sm font-semibold transition-colors duration-150 ${isActive ? "bg-violet-100 text-violet-800 ring-1 ring-inset ring-violet-200" : "text-slate-600 hover:bg-slate-100"}`}>{label}</NavLink>
           ))}
         </nav>
         <button className="absolute bottom-6 left-5 right-5 rounded-xl border border-slate-200 px-3 py-3 text-sm font-bold text-slate-600" onClick={logout}>Sign out</button>
