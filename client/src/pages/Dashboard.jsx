@@ -22,7 +22,7 @@ export default function Dashboard() {
         <Link className="rounded-xl bg-violet-700 px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-violet-800 focus-visible:outline-offset-4 active:bg-violet-900" to="/interview/setup">Start interview</Link>
       </div>
       <div className="mt-8 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
-        {cards.map(([label, value]) => <article className="rounded-2xl border border-violet-100 bg-white p-5" key={label}><p className="text-sm font-semibold text-slate-500">{label}</p><strong className="mt-3 block font-display text-3xl tracking-[-0.05em]">{value}</strong></article>)}
+        {cards.map(([label, value]) => <article className="rounded-2xl border border-violet-100 bg-white p-5 transition duration-200 hover:-translate-y-0.5 hover:border-violet-200 hover:shadow-md" key={label}><p className="text-sm font-semibold text-slate-500">{label}</p><strong className="mt-3 block font-display text-3xl tracking-[-0.05em]">{value}</strong></article>)}
       </div>
       <section className="mt-6 grid gap-6 lg:grid-cols-[1fr_320px]">
         <article className="rounded-2xl border border-violet-100 bg-white p-6"><h2 className="font-display text-xl font-bold">Recent activity</h2>{activity.length ? <div className="mt-5 space-y-3">{activity.map((item) => <Link className="flex items-center justify-between rounded-xl bg-slate-50 px-4 py-3" key={item.id} to={`/interview/${item.id}`}><span className="text-sm font-bold">{item.title}</span><span className="text-xs text-slate-500">{item.status}</span></Link>)}</div> : <p className="mt-5 rounded-xl bg-slate-50 p-5 text-sm text-slate-500">No interviews yet. Create your first practice session.</p>}</article>
