@@ -5,6 +5,9 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import "./app.css";
 import App from "./App.jsx";
 import Dashboard from "./pages/Dashboard.jsx";
+import Process from "./pages/Process.jsx";
+import Capabilities from "./pages/Capabilities.jsx";
+import Contact from "./pages/Contact.jsx";
 import InterviewSetup from "./pages/InterviewSetup.jsx";
 import InterviewRoom from "./pages/InterviewRoom.jsx";
 import History from "./pages/History.jsx";
@@ -20,6 +23,9 @@ createRoot(document.getElementById("root")).render(
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<App />} />
+          <Route path="/process" element={<Process />} />
+          <Route path="/capabilities" element={<Capabilities />} />
+          <Route path="/contact" element={<Contact />} />
           <Route path="/login" element={<AuthPage />} />
           <Route path="/dashboard" element={<Protected><Dashboard /></Protected>} />
           <Route path="/interview/setup" element={<Protected><InterviewSetup /></Protected>} />

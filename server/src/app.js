@@ -2,11 +2,11 @@ import cors from "cors";
 import express from "express";
 import helmet from "helmet";
 import { rateLimit } from "express-rate-limit";
-import { createClient } from "@supabase/supabase-js";
 import { GoogleGenerativeAI } from "@google/generative-ai";
 import { randomUUID } from "node:crypto";
 import { logger } from "./logger.js";
-import { evaluateAnswer } from "./services/answerEvaluator.js";
+import { DEFAULT_GEMINI_MODEL, evaluateAnswer } from "./services/answerEvaluator.js";
+import { createSupabaseClients } from "./services/supabaseClients.js";
 
 const app = express();
 const isProduction = process.env.NODE_ENV === "production";
@@ -18,24 +18,17 @@ if (hasSupabaseConfiguration && (!process.env.SUPABASE_URL || !process.env.SUPAB
 if (process.env.SUPABASE_URL && !/^https?:\/\//i.test(process.env.SUPABASE_URL)) {
   throw new Error("SUPABASE_URL must be the project's HTTP(S) API URL, not a PostgreSQL connection string.");
 }
-const schemaAwareFetch = (input, init = {}) => {
-  const url = typeof input === "string" ? input : input.url;
-  if (!url.includes("/rest/v1/")) return fetch(input, init);
-
-  const headers = new Headers(typeof input === "string" ? undefined : input.headers);
-  new Headers(init.headers).forEach((value, name) => headers.set(name, value));
-  headers.set("Accept-Profile", applicationSchema);
-  const method = (init.method || (typeof input === "string" ? "GET" : input.method)).toUpperCase();
-  if (!["GET", "HEAD"].includes(method)) headers.set("Content-Profile", applicationSchema);
-  return fetch(input, { ...init, headers });
-};
-const supabase =
+const supabaseClients =
   hasSupabaseConfiguration
-    ? createClient(process.env.SUPABASE_URL, process.env.SUPABASE_SERVICE_ROLE_KEY, {
-        db: { schema: "public" },
-        global: { fetch: schemaAwareFetch },
+    ? createSupabaseClients({
+        url: process.env.SUPABASE_URL,
+        anonKey: process.env.SUPABASE_ANON_KEY,
+        serviceRoleKey: process.env.SUPABASE_SERVICE_ROLE_KEY,
+        schema: applicationSchema,
       })
     : null;
+const supabase = supabaseClients?.database || null;
+const supabaseAuth = supabaseClients?.auth || null;
 
 app.use(
   cors({
@@ -121,7 +114,7 @@ async function authenticate(request, response, next) {
   if (!token) return error(response, "UNAUTHORIZED", "Authentication required", 401);
 
   if (supabase) {
-    const { data, error: authError } = await supabase.auth.getUser(token);
+    const { data, error: authError } = await supabaseAuth.auth.getUser(token);
     if (authError || !data.user) return error(response, "UNAUTHORIZED", "Invalid or expired access token", 401);
     request.user = { id: data.user.id, email: data.user.email };
     return next();
@@ -216,7 +209,7 @@ async function generateQuestion(config, index, previousQuestions = []) {
   if (!process.env.GEMINI_API_KEY) return fallbackQuestion(config, index);
   try {
     const model = new GoogleGenerativeAI(process.env.GEMINI_API_KEY).getGenerativeModel({
-      model: process.env.GEMINI_MODEL || "gemini-2.0-flash",
+      model: process.env.GEMINI_MODEL || DEFAULT_GEMINI_MODEL,
       generationConfig: { responseMimeType: "application/json" },
     });
     const prompt = `Generate one original interview question as JSON with keys question_text, question_type, topic, difficulty, options, maximum_marks. Do not repeat or paraphrase any previous question. Interview category: ${config.category}. Topics: ${(config.topics || []).join(", ")}. Difficulty: ${config.difficulty}. Experience: ${config.experienceLevel}. Previous questions: ${JSON.stringify(previousQuestions)}. Return no markdown or extra text.`;
@@ -502,7 +495,7 @@ app.post("/api/v1/auth/register", authRateLimit, async (request, response) => {
     } catch (reason) {
       return respondDatabaseNotReady(request, response, reason);
     }
-    const { data, error: authError } = await supabase.auth.signUp({ email, password, options: { data: { full_name: fullName } } });
+    const { data, error: authError } = await supabaseAuth.auth.signUp({ email, password, options: { data: { full_name: fullName } } });
     if (authError) {
       logger.warn("Supabase registration rejected", {
         requestId: request.logId,
@@ -514,7 +507,18 @@ app.post("/api/v1/auth/register", authRateLimit, async (request, response) => {
         authError.code === "user_already_exists" ||
         authError.code === "email_exists" ||
         /already (?:been )?(?:registered|exists)/i.test(authError.message);
-      return error(response, alreadyExists ? "ACCOUNT_EXISTS" : "AUTH_ERROR", authError.message, alreadyExists ? 409 : 400);
+      const emailRateLimited =
+        authError.status === 429 || authError.code === "over_email_send_rate_limit";
+      const upstreamClientError =
+        Number.isInteger(authError.status) && authError.status >= 400 && authError.status < 500;
+      return error(
+        response,
+        alreadyExists ? "ACCOUNT_EXISTS" : emailRateLimited ? "RATE_LIMITED" : "AUTH_ERROR",
+        emailRateLimited
+          ? "Supabase temporarily limited signup emails. Wait before trying again, or configure custom SMTP for your Supabase project."
+          : authError.message,
+        alreadyExists ? 409 : emailRateLimited ? 429 : upstreamClientError ? authError.status : 400,
+      );
     }
     if (data.user) await saveProfile(data.user, { full_name: fullName });
     return json(response, {
@@ -536,7 +540,7 @@ app.post("/api/v1/auth/login", authRateLimit, async (request, response) => {
     } catch (reason) {
       return respondDatabaseNotReady(request, response, reason);
     }
-    const { data, error: authError } = await supabase.auth.signInWithPassword({ email, password });
+    const { data, error: authError } = await supabaseAuth.auth.signInWithPassword({ email, password });
     if (authError) {
       logger.warn("Supabase login rejected", {
         requestId: request.logId,
@@ -751,6 +755,7 @@ app.post("/api/v1/interviews/:id/answer", authenticate, async (request, response
   const evaluation = await evaluateAnswer({
     question,
     answerText,
+    requestId: request.logId,
   });
   const answer = {
     id: randomUUID(),

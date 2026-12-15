@@ -29,7 +29,7 @@ A role-focused mock interview practice app built with React, Vite, Express, Supa
 
 InterviewAI is being developed as a text-first mock interview practice tool. The product concept is to let candidates focus on a target role and interview type, practice answering questions, and use feedback to guide their preparation.
 
-The current site introduces that concept with sections about the practice experience, process, interview topics, career stages, and contact/get-started navigation. Its visual artwork is created with CSS; the current landing page does not require external image assets to display.
+The public website includes dedicated `/process`, `/capabilities`, and `/contact` pages alongside the landing page. Its visual artwork is created with CSS; the pages do not require external image assets to display.
 
 ## ✨ What you can do today
 
@@ -133,10 +133,13 @@ The server supports these environment variables:
 | `PORT` | `5000` | Port on which the Express server listens. |
 | `CLIENT_URL` | `http://localhost:5173` | Frontend origin allowed by the server's CORS configuration. |
 | `SUPABASE_URL` | — | Supabase Project API URL (`https://<project-ref>.supabase.co`). |
+| `SUPABASE_ANON_KEY` | — | Supabase anon/publishable key used only for server-side Auth requests. |
 | `SUPABASE_SERVICE_ROLE_KEY` | — | Backend-only Supabase service key. Never expose it to the frontend. |
 | `GEMINI_API_KEY` | — | Enables Gemini question generation and answer evaluation. |
-| `GEMINI_MODEL` | `gemini-2.0-flash` | Gemini model used by the backend. |
+| `GEMINI_MODEL` | `gemini-3.1-flash-lite` | Gemini model used by the backend. Set to `gemini-3.5-flash-lite` to use that stable model instead. |
 | `LOG_LEVEL` | `debug` locally, `info` in production | Structured server logs: `debug`, `info`, `warn`, or `error`. |
+
+Gemini evaluates answers against the question type and difficulty, with separate marks for overall quality, accuracy, clarity, and demonstrated understanding. Feedback includes specific strengths, gaps, an actionable improvement, and an example answer. Without `GEMINI_API_KEY`, the API labels results as demo evaluation. If Gemini is configured but its request fails, the API reports an evaluation error and logs the model and upstream error details rather than returning demo scores.
 
 API logs include a request ID, method, path, status, and duration (never request bodies or authorization tokens). Use the response's `X-Request-Id` to match browser API errors with server logs. Gemini fallback and unexpected API errors are also logged; stack traces are limited to development.
 

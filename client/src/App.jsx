@@ -1,10 +1,10 @@
 import { useEffect, useRef, useState } from "react";
 
 const navigation = [
-  ["Work", "#experience"],
-  ["Process", "#process"],
-  ["Capabilities", "#topics"],
-  ["Contact", "#contact"],
+  ["Work", "/#experience"],
+  ["Process", "/process"],
+  ["Capabilities", "/capabilities"],
+  ["Contact", "/contact"],
 ];
 
 const benefits = [
@@ -229,7 +229,7 @@ function App() {
               </span>
             </a>
           ))}
-          <a className="group hidden max-[900px]:mt-[18px] max-[900px]:flex max-[900px]:items-center max-[900px]:justify-between max-[900px]:rounded-full max-[900px]:bg-violet-700 max-[900px]:px-[18px] max-[900px]:py-[15px] max-[900px]:text-[0.82rem] max-[900px]:font-bold max-[900px]:text-white max-[900px]:transition-colors max-[900px]:hover:bg-violet-800 max-[900px]:active:bg-violet-900 max-[900px]:focus-visible:bg-violet-800" href="/login" onClick={closeMenu}>
+          <a className="group hidden max-[900px]:mt-[18px] max-[900px]:flex max-[900px]:items-center max-[900px]:justify-between max-[900px]:rounded-full max-[900px]:bg-violet-700 max-[900px]:px-[18px] max-[900px]:py-[15px] max-[900px]:text-[0.82rem] max-[900px]:font-bold max-[900px]:text-white max-[900px]:transition-colors max-[900px]:hover:bg-violet-800 max-[900px]:active:bg-violet-900 max-[900px]:focus-visible:bg-violet-800" href="/capabilities" onClick={closeMenu}>
             Explore interview topics <span className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden="true">↗</span>
           </a>
         </nav>
@@ -386,7 +386,7 @@ function App() {
                 milestone focuses on text-based sessions before voice and resume
                 features.
               </p>
-              <a className="group mt-[18px] inline-flex items-center gap-2.5 border-b border-[#18171f] pb-[7px] text-[0.86rem] font-bold transition-colors hover:border-violet-700 hover:text-violet-700 focus-visible:border-violet-700 focus-visible:text-violet-700 group" href="#process">
+              <a className="group mt-[18px] inline-flex items-center gap-2.5 border-b border-[#18171f] pb-[7px] text-[0.86rem] font-bold transition-colors hover:border-violet-700 hover:text-violet-700 focus-visible:border-violet-700 focus-visible:text-violet-700 group" href="/process">
                 See how it works{" "}
                 <span className={commonClasses.linkArrow} aria-hidden="true">
                   ↗
@@ -547,7 +547,7 @@ function App() {
                 </p>
                 <a
                   className="group flex items-center justify-between border-t border-violet-100 pt-[15px] text-[0.77rem] font-bold transition hover:border-violet-300 hover:text-violet-700 focus-visible:border-violet-300 focus-visible:text-violet-700 max-[640px]:min-h-11 group"
-                  href="/login"
+                  href="/capabilities"
                   aria-label={`Explore topics for ${audience.title}`}
                 >
                   Explore topics{" "}
@@ -594,7 +594,7 @@ function App() {
               </h3>
               <a
                 className="group inline-flex min-h-12 items-center justify-center gap-[22px] rounded-full border border-slate-900/10 bg-white px-[23px] text-[0.83rem] font-bold text-[#18171f] shadow-md transition hover:-translate-y-0.5 hover:bg-violet-100 active:translate-y-0 active:shadow-sm focus-visible:bg-violet-100 max-[640px]:min-h-[45px] max-[640px]:gap-[15px] max-[640px]:px-[17px] max-[640px]:text-[0.76rem] relative z-[1] min-h-11 rounded-full !bg-[#18171f] px-[17px] text-[0.75rem] !text-white hover:!bg-violet-800 group"
-                href="#topics"
+                href="/capabilities"
               >
                 Explore interview topics{" "}
                 <span className={commonClasses.linkArrow} aria-hidden="true">
