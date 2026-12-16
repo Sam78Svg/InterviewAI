@@ -49,9 +49,9 @@ export default function AuthPage() {
           <label className="block text-sm font-bold">Password<input className="mt-2 w-full rounded-xl border border-slate-200 px-3 py-3" name="password" type="password" minLength={8} required /></label>
           {error && <p className="rounded-lg bg-rose-50 px-3 py-2 text-sm text-rose-700" role="alert">{error}</p>}
           {notice && <p className="rounded-lg bg-emerald-50 px-3 py-2 text-sm text-emerald-700" role="status">{notice}</p>}
-          <button className="w-full rounded-xl bg-violet-700 px-4 py-3 font-bold text-white disabled:opacity-60" disabled={busy}>{busy ? "Please wait..." : mode === "login" ? "Sign in" : "Create account"}</button>
+          <button className="w-full rounded-xl bg-violet-700 px-4 py-3 font-bold text-white transition-colors hover:bg-violet-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-700 active:bg-violet-900 disabled:opacity-60" disabled={busy}>{busy ? "Please wait..." : mode === "login" ? "Sign in" : "Create account"}</button>
         </form>
-        <button className="mt-5 w-full text-sm font-semibold text-violet-700" onClick={() => { setMode(mode === "login" ? "register" : "login"); setError(""); setNotice(""); }}>{mode === "login" ? "New here? Create an account" : "Already have an account? Sign in"}</button>
+        <button className="mt-5 w-full rounded-lg py-2 text-sm font-semibold text-violet-700 transition-colors hover:text-violet-900 hover:underline hover:underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-700" onClick={() => { setMode(mode === "login" ? "register" : "login"); setError(""); setNotice(""); }}>{mode === "login" ? "New here? Create an account" : "Already have an account? Sign in"}</button>
       </section>
     </main>
   );
