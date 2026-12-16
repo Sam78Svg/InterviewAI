@@ -44,9 +44,9 @@ export default function AuthPage() {
         <h1 className="mt-8 font-display text-3xl font-extrabold tracking-[-0.05em]">{mode === "login" ? "Welcome back" : "Create your account"}</h1>
         <p className="mt-2 text-sm text-slate-500">{mode === "login" ? "Continue your interview practice." : "Start your role-specific preparation."}</p>
         <form className="mt-7 space-y-4" onSubmit={submit}>
-          {mode === "register" && <label className="block text-sm font-bold">Full name<input className="mt-2 w-full rounded-xl border border-slate-200 px-3 py-3" name="fullName" required /></label>}
-          <label className="block text-sm font-bold">Email address<input className="mt-2 w-full rounded-xl border border-slate-200 px-3 py-3" name="email" type="email" required /></label>
-          <label className="block text-sm font-bold">Password<input className="mt-2 w-full rounded-xl border border-slate-200 px-3 py-3" name="password" type="password" minLength={8} required /></label>
+          {mode === "register" && <label className="block text-sm font-bold">Full name<input autoComplete="name" className="mt-2 w-full rounded-xl border border-slate-200 px-3 py-3" name="fullName" required /></label>}
+          <label className="block text-sm font-bold">Email address<input autoComplete="email" className="mt-2 w-full rounded-xl border border-slate-200 px-3 py-3" name="email" type="email" required /></label>
+          <label className="block text-sm font-bold">Password<input autoComplete={mode === "login" ? "current-password" : "new-password"} className="mt-2 w-full rounded-xl border border-slate-200 px-3 py-3" name="password" type="password" minLength={8} required /></label>
           {error && <p className="rounded-lg bg-rose-50 px-3 py-2 text-sm text-rose-700" role="alert">{error}</p>}
           {notice && <p className="rounded-lg bg-emerald-50 px-3 py-2 text-sm text-emerald-700" role="status">{notice}</p>}
           <button className="w-full rounded-xl bg-violet-700 px-4 py-3 font-bold text-white transition-colors hover:bg-violet-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-700 active:bg-violet-900 disabled:opacity-60" disabled={busy}>{busy ? "Please wait..." : mode === "login" ? "Sign in" : "Create account"}</button>
